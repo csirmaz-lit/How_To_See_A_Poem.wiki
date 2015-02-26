@@ -12,4 +12,4 @@ The generation of layer III might be optional at least in the sense of
 formulating a conscious and verbalized (thus necessarily abstracted)
 interpretation of an artwork.  See [[theme]].
 
-<img src="images/communicative_schemes.jpg" alt="" />
+<img src="images/representative_framework.jpg" alt="" />

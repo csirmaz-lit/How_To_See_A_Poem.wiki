@@ -19,4 +19,4 @@ of the [[mineme]], the [[image]], and [[layer_a|layers A]] and
 
 Layer II is one of the two [[representing layers]].
 
-<img src="images/communicative_schemes.jpg" alt="" />
+<img src="images/representative_framework.jpg" alt="" />

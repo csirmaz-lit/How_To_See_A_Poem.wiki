@@ -10,3 +10,5 @@ Thus, the work can be defined as these two layers together, as the
 [[representing layers]].
 
 According to the model of [[embedded communicative schemes]], the work is the (external) [[external_message|MESSAGE]].
+
+<img src="images/communicative_schemes.jpg" alt="" />

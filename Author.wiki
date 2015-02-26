@@ -8,4 +8,6 @@ one.
 
 TODO: embedded communicative schemes
 
+<img src="images/communicative_schemes.jpg" alt="" />
+
 TODO: scale of authors, degrees of biographicalness

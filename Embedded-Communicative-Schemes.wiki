@@ -2,4 +2,4 @@
 
 TODO
 
-[[File:images/communicative_schemes.jpg]]
+<img src="images/communicative_schemes.jpg" />

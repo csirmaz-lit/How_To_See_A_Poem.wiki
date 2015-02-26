@@ -7,3 +7,5 @@ centred around the [[global exhibit]] of a work.  If there is no
 '''metathesis,''' that is, if [[layer III]] is rendered directly into [[layer
 I]], and [[layer II]] is missing, then the text is considered to be
 non-artistic.
+
+<img src="images/representative_framework.jpg" alt="" />

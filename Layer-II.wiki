@@ -18,3 +18,5 @@ of the [[mineme]], the [[image]], and [[layer_a|layers A]] and
 [[layer_b|B]], among others.
 
 Layer II is one of the two [[representing layers]].
+
+<img src="images/communicative_schemes.jpg" alt="" />

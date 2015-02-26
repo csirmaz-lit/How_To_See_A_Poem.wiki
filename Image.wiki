@@ -1,0 +1,8 @@
+====== Image ======
+
+An **image** is a set of related [[mineme]]s which describe—that is, create a visualizable model of—the mineme at the centre of the image, the [[exhibit]]. The image and its exhibit are said to be [[motivation|motivated]] by elements related to them. 
+
+
+----
+
+See also [[image hierarchy]]

@@ -1,0 +1,9 @@
+====== Mineme ======
+
+
+The elements that I consider capable of motivating [[image]]s are those which are able to trigger immediate (usually visual) associations. I shall use [[concreteness]] in the sense that a concrete element triggers more associations than an abstract or conceptual one.
+
+Regarding grammatical categories, I have found that elements motivating images are most often nouns or short noun phrases. However, certain verbs (consider fighting or plucking, for example) or other content words may also be visual enough to be included in this class.
+
+ 
+Analysing the distribution of these elements has proved fruitful partly because they can be regarded as unaltered during their translation from [[layer I]] to [[layer II]] in the perception process. In this respect, these elements behave like minimal, atomic building blocks, and based on this property, I also refer to them as minemes. It can also be suggested that the set of elements associated with a mineme is more or less fixed in a given interpretive community, while, at the same time, such associations will, naturally, be altered by the context, by other minemes in the same image.

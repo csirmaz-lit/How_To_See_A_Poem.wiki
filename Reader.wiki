@@ -1,0 +1,9 @@
+====== Reader ======
+
+The '''reader''' is the extratextual addressee of the artistic communication,
+the (external) [[external_addressee|ADDRESSEE]] of the (external)
+[[external_message|MESSAGE]].
+
+It might be hard to determine how s/he is represented in the [[work]], as
+both the (internal) ''[[internal_addressee|addressee]]'' and the (internal)
+''[[internal_addresser|addresser]]'' are possible candidates for this role.

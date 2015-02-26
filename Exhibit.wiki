@@ -1,0 +1,4 @@
+
+An '''exhibit''' is the central [[mineme]] of an [[image]]. It is this element
+that is described ([[motivation|motivated]]) by all other minemes in the
+image; in other words, the image is "about" its exhibit.

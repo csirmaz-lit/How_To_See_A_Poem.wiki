@@ -1,0 +1,46 @@
+
+===== The concrete / conceptual scale =====
+
+These properties do not imply a difference of character; rather, they
+represent a one-dimensional graded categorization.  Concreteness, moreover,
+is essentially the same as the level of abstraction of names of objects
+(categories) as defined in cognitive science, and as used, among others, by
+Eleanor Rosch.((Eleanor Rosch, “Principles of Categorization” (1978), in
+Concepts: Core Readings, ed.  Eric Margolis and Stephen Lawrence (Cambridge,
+MA: MIT Press, 1999), 189–206.)) According to her definitions, when two
+object names (categories) are related to each other via class inclusion, it
+is easy to determine their relative concreteness, as greater inclusiveness
+means a higher level of abstraction.  To take an example, swallow is more
+concrete and less abstract than bird, as the latter contains the category
+swallow, and the subordinate category is not exhaustive of bird, the
+superordinate one.  This implies that swallow has a more specific size,
+outline and plumage than a generalized bird, even if prototypicality is
+taken into account.  Swallow is also associated with summer based on the
+idiom, which contributes further to the associations this element can
+trigger.  In a similar fashion, short noun phrases (e.g.  kitchen table,
+stone table) are more concrete than what they specify (table).
+
+
+When, however, none of the elements (categories) are included in the other,
+an indirect comparison has to be made.  Rosch introduces the notion of basic
+objects (e.g.  table) which are the most inclusive categories whose members
+still share a large number of attributes.  She also suggests that most basic
+objects are at the same level of abstraction.((Rosch, pp.  192, 191.)) I
+consider basic objects the most abstract elements that can motivate images,
+as superordinate categories (e.g.  furniture), that is, concepts, are
+usually not visualizable enough.  In fact, Rosch suggests that basic objects
+are the most inclusive categories which can have a mental image.((Rosch, p. 
+195.)) With basic objects defined, it is possible to compare the
+concreteness of two unrelated elements by comparing their perceived distance
+from, that is, their inclusiveness relative to their respective basic
+objects.
+
+
+Rosch herself extended the notion of basic objects to events. Moreover,
+concreteness and abstractness may also be related to the amount of
+information a given element conveys.  In this respect, swallow is more
+concrete than bird because it selects a more limited set of entities.  In
+order to restrict the number of entities an element refers to, it needs to
+provide more information regarding the entities themselves, and a greater
+amount of information enriches an image to a greater degree.
+

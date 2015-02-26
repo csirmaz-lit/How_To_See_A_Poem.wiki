@@ -1,0 +1,6 @@
+
+'''Motivation''' is the process during which a mental (usually visual) image
+of a [[mineme]] is enriched by other minemes related to it.  It yields a
+more [[concrete]] representation of the motivated mineme.  This
+representation (this collection of minemes) is called an [[image]], and
+an image is also said to be '''motivated''' by its constituent elements.

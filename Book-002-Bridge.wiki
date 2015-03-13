@@ -19,9 +19,19 @@ maybe upwards, in the form of a bridge.
 <img src="https://raw.githubusercontent.com/csirmaz/How_To_See_A_Poem/master/book/images/bridge-model.png"/>
 
 The author, instead of saying what she means directly, will "translate" it before rendering it into
-text, which can travel on top of the bridge to the reader, unhindered by the water.
+text, which can then travel on top of the bridge to the reader, unhindered by the mud and the water.
 
-The permise of this book is that this translation uses images.
+The permise of this book is that this translation uses '''images'''.
+
+The importance of these images, which are mostly but not necessarily visual,
+is given by the fact that with the correct approach, it is easy to find them,
+and they will not only tell us whether some text is artistic, but also point
+at how the text works: what is at its centre, how it builds up, and how it means.
+
+It is the presence of images that makes the communication indirect and artistic--if it's art, there are images;
+if there are no images, then the text you're reading is a news report or a maths exam.
+Clever, informative, just not art.
+But how can we be so sure and what exactly are these images? This is what we're going to explore.
 
 [[Book 000 Contents|Back to the contents]]
 

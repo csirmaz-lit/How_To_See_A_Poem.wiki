@@ -12,7 +12,7 @@ So how does this indirection work, and why is it there at all?
 Any text, or painting, sign, sculpture, traffic light or musical note is some kind of communication,
 and so literature is communication as well: the author says something, and the reader listens.
 But what if there's an obstacle between them?
-Imagine this a wide, swampy river, and the author and the reader stranded on its two sides.
+Imagine a wide, swampy river, and the author and the reader stranded on its two sides.
 If they cannot communicate directly, the sensible thing to do is to take a detour,
 maybe upwards, in the form of a bridge.
 

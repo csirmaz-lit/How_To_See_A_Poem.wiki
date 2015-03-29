@@ -62,7 +62,26 @@ the gastrointestinal ailments of the author
 will only shift the balance between the text and the biographemes,
 but it will not explain their effect.
 
-TODO biogaphical and constructed authors are just a scale
+Sometimes there is a distinction drawn between the so-called biographical author
+(who actually existed and wrote the text), and the constructed author,
+who is the model of the author in the reader's mind.
+But the fact that we cannot objectively know another person fully shows
+that these kinds of authors are not that different after all,
+as the biographical author we know is just as constructed as the reader's author,
+made up from the bits of information we have managed to collect.
+We are, in fact, on the same level as the reader.
+We both see the text, and we both have some information about its author.
+And this means that just like the biographical author and the constructed author are the same,
+the author's meaning, intention or experience and the reader's interpretation (the meaning she sees) are also the same.
+This is because we guess what the author's experience was based on the same information
+that the reader uses to construct a meaning.
+There is only a limited amount of information available (the text and historical knowledge about the
+life and times of the author), and only so many conclusions can be drawn from it.
+Of course, different readers may construct slightly different meanings,
+but what is important to realise is that when we attempt to reconstruct the author
+and how she produced the work, we are, in fact, using the same information
+and are doing the same thing as a reader does when reading and interpreting the text.
+What we know of the writing is the same as what we know about the reading.
 
 TODO meaning and experience are thus the same and cannot be known
 

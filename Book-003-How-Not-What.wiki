@@ -1,0 +1,71 @@
+=Ask How, Not What=
+
+You'll notice that this visual metaphor places the author's original
+experience, from which the work is often supposed to stem from, and the
+interpretation, or the ''meaning'' the reader (you or me) gets from the text,
+all at the bottoms of the pillars, submerged in mud and water.  This
+may be surprising, as getting at this meaning is often the aim of casual
+conversations about texts, novels and even movies, and getting at what the
+writer could have meant is quite often the topic of scholarly discussions at
+universities.
+
+On an abstract level, 
+it's often pretty clear what a text means, or what it is about.
+For example,
+''Hamlet'' is pretty clearly ''about'' the inability to act,
+and ''Romeo and Juliet'' is, inescapably, about the individual versus society,
+or, the Medieval (tradition, hierarchy, family) versus the Renaissance
+(humanism, individualism and science).
+But we feel that there is a lot more going on here:
+''Hamlet'' is about the inability to act, but this problem is approached
+by presenting a prince who is supposed to revenge the death of his father.
+What is the connection between the prince and inaction? 
+''How'' does the text approach and describe the problem of inaction?
+Why did the author decide to pair up a prince with this problem?
+These are the questions we are usually interested in when we ask what something means.
+It's the ''how'', not the ''what''.
+
+This shift of focus reveals, I believe, that studying literature
+is not very different from an actual science, as what we are asking is
+how a certain thing works. We see a phenomenon (there is a text, and it
+affects people who read it), and we would like to know how it does that,
+why it does that. We would like to understand this phenomenon
+by being able to predict the effect of the text, just
+like we believe that we understand electromagnetic waves when we can
+predict what happens when they hit that coin you left in your pocket at the airport.
+
+To me, trying to describe what the author meant, or what her state of mind was
+when she wrote the text, may provide interesting information, but will not,
+ultimately, help us understand the phenomenon of literature, or how the text works.
+We feel that a given text affects us, and we are naturally curious about
+how and why it does that. But then to say that the text is like that because
+the author had difficulty scribing the letter G, or was at the time
+attending court hearings having been falsely accused of treason by a soldier
+(as happened to William Blake), is creating only a semblance of explanation
+and understanding. It explains away the text, without really explaining much
+about literature.
+
+Naturally, such inquiries into the times and lives of authors are historically
+significant, and can very often enhance what we take away from a text.
+But what we don't usually consider is that objectively, we will never be able
+to know what is (let alone was!) in another person's mind.
+Moreover, pieces of information about the author's life (biographemes, to use Roland Barthes's term)
+that allow us to guess what was in there, only affect ''our'', the reader's understanding of the author.
+We ''read'' the author in the same way as we read the text he produced,
+and the two, combined, will create some effect in us.
+In some cases, we hardly need (or have) any information about an author,
+like when reading a Wikipedia article.
+In other cases, we do need quite a bit of information to decipher
+archaic words or allusions to contemporary events long forgotten centuries ago.
+In either case, dwelving more in the financial situation or
+the gastrointestinal ailments of the author 
+will only shift the balance between the text and the biographemes,
+but it will not explain their effect.
+
+TODO biogaphical and constructed authors are just a scale
+
+TODO meaning and experience are thus the same and cannot be known
+
+See also
+* http://epcsirmaz.blogspot.co.uk/2012/09/how-to-read-writing-and-write-reading.html
+* http://epcsirmaz.blogspot.co.uk/2012/08/there-is-only-one-kind-of-author-one.html

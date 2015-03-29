@@ -72,7 +72,7 @@ made up from the bits of information we have managed to collect.
 We are, in fact, on the same level as the reader.
 We both see the text, and we both have some information about its author.
 And this means that just like the biographical author and the constructed author are the same,
-the author's meaning, intention or experience and the reader's interpretation (the meaning she sees) are also the same.
+what we know about the author's meaning, intention or experience and the reader's interpretation (the meaning she sees) are also the same.
 This is because we guess what the author's experience was based on the same information
 that the reader uses to construct a meaning.
 There is only a limited amount of information available (the text and historical knowledge about the

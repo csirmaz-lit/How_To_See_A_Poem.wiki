@@ -3,12 +3,21 @@
 You'll notice that this visual metaphor places the author's original
 experience, from which the work is often supposed to stem from, and the
 interpretation, or the ''meaning'' the reader (you or me) gets from the text,
-all at the bottoms of the pillars, submerged in mud and water.  This
-may be surprising, as getting at this meaning is often the aim of casual
+all at the bottoms of the pillars, hidden, obscured, submerged in mud and water.
+This reflects the fact that getting at this meaning is often the aim of casual
 conversations about texts, novels and even movies, and getting at what the
 writer could have meant is quite often the topic of scholarly discussions at
 universities.
+But these ongoing conversations show that meaning and the author's experience
+cannot be fully uncovered, and, indeed, I argue that by the very nature
+of a full bridge being built on top of them, experience and meaning
+must stay hidden from us.
+By this, I mean two things.
+One is that it is not possible to objectively know experience and meaning,
+and the other is that looking for or attempting to define them in a text
+doesn't, ultimately, tell us anything important about the text.
 
+Let me start with the second one.
 On an abstract level, 
 it's often pretty clear what a text means, or what it is about.
 For example,
@@ -42,16 +51,31 @@ how and why it does that. But then to say that the text is like that because
 the author had difficulty scribing the letter G, or was at the time
 attending court hearings having been falsely accused of treason by a soldier
 (as happened to William Blake), is creating only a semblance of explanation
-and understanding. It explains away the text, without really explaining much
-about literature.
+and understanding. It explains away the text, without really explaining 
+what happens when we read it.
 
 Naturally, such inquiries into the times and lives of authors are historically
 significant, and can very often enhance what we take away from a text.
 But what we don't usually consider is that objectively, we will never be able
-to know what is (let alone was!) in another person's mind.
-Moreover, pieces of information about the author's life (biographemes, to use Roland Barthes's term)
-that allow us to guess what was in there, only affect ''our'', the reader's understanding of the author.
-We ''read'' the author in the same way as we read the text he produced,
+to know what is (let alone was!) in another person's mind,
+we merely deduce their state of mind from what we see, hear and read
+from the other person, and by assuming that they function similarly to us
+-- for example, if they cry, they are likely be shocked and/or sad.
+Because of this, we will abandon the impossible quest of answering,
+once and for all, what exactly a text means or precisely what its author
+was thinking of (which, by the way, was most probably the growing pile
+of unpaid bills on her desk), safe for talking about these in exteremely
+abstract terms.
+We cannot unearth these out without destroying our bridge as a whole.
+
+==The Symmetry of Reading and Writing==
+
+As an aside, it is worth spending a bit more time on the question
+what it means to know the author.
+Pieces of information about the author's life (biographemes, to use Roland Barthes's term)
+that allow us to guess their state of mind will lead to us
+building up a model, and interpretation of the author in our minds.
+In this sense, we ''read'' the author in the same way as we read the text he produced,
 and the two, combined, will create some effect in us.
 In some cases, we hardly need (or have) any information about an author,
 like when reading a Wikipedia article.
@@ -62,17 +86,18 @@ the gastrointestinal ailments of the author
 will only shift the balance between the text and the biographemes,
 but it will not explain their effect.
 
-Sometimes there is a distinction drawn between the so-called biographical author
+Moreover, it is important to realise that the creation of this model of the author
+is happening in every reader of a text, all the time.
+Although sometimes there is a distinction drawn between the so-called biographical author
 (who actually existed and wrote the text), and the constructed author,
-who is the model of the author in the reader's mind.
-But the fact that we cannot objectively know another person fully shows
+who is the model of the author in the reader's mind,
+the fact that we cannot objectively know another person shows
 that these kinds of authors are not that different after all,
-as the biographical author we know is just as constructed as the reader's author,
-made up from the bits of information we have managed to collect.
-We are, in fact, on the same level as the reader.
+as the biographical author we know is just as constructed as the reader's author.
+We are, in fact, on the same level as our imagined reader.
 We both see the text, and we both have some information about its author.
 And this means that just like the biographical author and the constructed author are the same,
-what we know about the author's meaning, intention or experience and the reader's interpretation (the meaning she sees) are also the same.
+what we know about the author's meaning, intention or experience, and the reader's interpretation (the meaning she sees) are also the same.
 This is because we guess what the author's experience was based on the same information
 that the reader uses to construct a meaning.
 There is only a limited amount of information available (the text and historical knowledge about the
@@ -82,9 +107,12 @@ but what is important to realise is that when we attempt to reconstruct the auth
 and how she produced the work, we are, in fact, using the same information
 and are doing the same thing as a reader does when reading and interpreting the text.
 What we know of the writing is the same as what we know about the reading.
+Based on this observation, we will treat writing, or production, to be
+the exact mirror image of reading, or reception, simply because there isn't
+anything else we can do.
 
-TODO meaning and experience are thus the same and cannot be known
+[[Book 000 Contents|Back to the contents]]
 
 See also
-* http://epcsirmaz.blogspot.co.uk/2012/09/how-to-read-writing-and-write-reading.html
-* http://epcsirmaz.blogspot.co.uk/2012/08/there-is-only-one-kind-of-author-one.html
+* [http://epcsirmaz.blogspot.co.uk/2012/09/how-to-read-writing-and-write-reading.html How to read a writing and write a reading]
+* [http://epcsirmaz.blogspot.co.uk/2012/08/there-is-only-one-kind-of-author-one.html There is only one kind of author: The one which no one knows]

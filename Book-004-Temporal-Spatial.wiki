@@ -1,0 +1,38 @@
+=Writing on the Wall=
+
+The bridge-like way of reading literature presented here
+connects not only the writer and the reader in a special way,
+but by suggesting that there are images in artistic texts,
+it also brings together two polar opposites or arranging information.
+One is what you see in a photograph, sculpture, painting or diagram:
+the bits of interest are arranged in two or three dimensions;
+you can study them from left to right, from down to top, diagonally,
+or after a couple of pints, in a tentatively wavy, hesitant, spiralling motion.
+
+In opposition to this are music, speech, and writing (calligraphy excluded),
+where information comes to us not in space, but in time, in a linear,
+one-dimensional fashion. You have access to a single piece of information
+at any given time, and you cannot choose in which order you access them.
+This mode of interacting with the world is mostly auditory
+(writing, or orthography, is very closely related to spoken language,
+and is often considered secondary to it),
+while pie charts, diagrams, paintings and sculpture is more visual.
+
+Naturally, there are many things that combine 
+spatial and temporal, visual and auditory.
+The real world changes in time, but happens in space;
+video games and movies are also like this (although most frequently only have two spatial dimensions).
+Reading words on paper or Braille, although linear on the large scale,
+involves countless look-aheads and backtracking with eyes and fingers.
+Understanding logic in computer code or formulae is much easier if one has access to multiple lines,
+and it is much harder if someone is reading it aloud to us,
+providing but a myopic window into its structure.
+
+However, what makes the current approach interesting
+
+- traditionally linear
+
+
+
+[[Book 000 Contents|Back to the contents]]
+

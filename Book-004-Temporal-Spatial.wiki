@@ -72,10 +72,12 @@ in the description we will argue that "car", "grass", trees" and "clouds"
 are as present in our "image" built from the text as "road" and "land".
 This is why Shakespeare's famous sonnet works, which begins like this:
 
-: My mistress' eyes are nothing like the sun;
-: Coral is far more red than her lips' red;
-: If snow be white, why then her breasts are dun;
-: If hairs be wires, black wires grow on her head.
+<blockquote>
+My mistress' eyes are nothing like the sun;<br/>
+Coral is far more red than her lips' red;<br/>
+If snow be white, why then her breasts are dun;<br/>
+If hairs be wires, black wires grow on her head.
+</blockquote>
 
 Although we understand that the mistress is not like them, we still
 visualise the sun, the coral, the snow and the wires.
@@ -85,8 +87,10 @@ where an element that is usually understood to be part of the scenery described
 is likened or identified with another element that isn't. In the following passage
 of positive description
 
-: His azure eyes floated aimlessly across the crater on the small foreign planet
+<blockquote>
+His azure eyes floated aimlessly across the crater on the small foreign planet
 that spinned around its axis as fast as a Martian ballet dancer.
+</blockquote>
 
 we visualise "eyes", "crater", "planet" as well as "azure" and "Martian ballet dancer",
 while we know that the latter elements are not actually present in the reality being presented.
@@ -101,6 +105,7 @@ the swirling, soft or loud and colourful impressions of the words they leave beh
 
 
 See also:
+
 - [[View]] and [[vision]] in the wiki
 
 [[Book 000 Contents|Back to the contents]]

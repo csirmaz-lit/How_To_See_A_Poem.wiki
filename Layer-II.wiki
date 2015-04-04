@@ -3,7 +3,7 @@
 reader during the act of reading.  Theoretically, this layer is supposed to
 contain all possible structures, and [[representism]] suggests that it is
 during interpretation (generation of [[layer III]]) only that readers
-emphasize certain structures in line with their interpretation, and suppress
+emphasise certain structures in line with their interpretation, and suppress
 others.
 
 Layer II, therefore, has a dual nature. On the one hand, strictly speaking,

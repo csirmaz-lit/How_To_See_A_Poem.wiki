@@ -5,7 +5,7 @@ interpretation abstracted to a level which is common to all the various
 experience]].  It is supposed that it is possible to arrive at a common
 abstraction based on the similarity of readers in an interpretive community.
 
-The theme can often be verbalized as a concept or a short phrase, but
+The theme can often be verbalised as a concept or a short phrase, but
 actually formulating the theme is optional in the reception of an artwork.
 
 <img src="images/representative_framework.jpg" alt="" />

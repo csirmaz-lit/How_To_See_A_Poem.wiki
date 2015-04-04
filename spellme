@@ -1,0 +1,1 @@
+ispell -t -d british -p ispell-dict *.wiki

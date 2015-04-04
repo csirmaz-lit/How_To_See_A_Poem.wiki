@@ -9,7 +9,7 @@ irrecoverable from the text and that interpretation differs among
 readers.
 
 The generation of layer III might be optional at least in the sense of
-formulating a conscious and verbalized (thus necessarily abstracted)
+formulating a conscious and verbalised (thus necessarily abstracted)
 interpretation of an artwork.  See [[theme]].
 
 <img src="images/representative_framework.jpg" alt="" />

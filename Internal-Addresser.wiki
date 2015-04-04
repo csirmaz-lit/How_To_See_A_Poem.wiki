@@ -1,5 +1,5 @@
 
-Usually italicized and written lowercase, the '''''addresser''''' is the
+Usually italicised and written lowercase, the '''''addresser''''' is the
 addresser of the second embedded communication.  As this entity is contained
 inside the [[external_message|MESSAGE]], the [[work]], it is a
 representation, and it usually represents the true

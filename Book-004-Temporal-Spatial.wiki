@@ -1,9 +1,9 @@
-=Writing on the Wall=
+=Writing in Space=
 
 The bridge-like way of reading literature presented here
 connects not only the writer and the reader in a special way,
 but by suggesting that there are images in artistic texts,
-it also brings together two polar opposites or arranging information.
+it also brings together two polar opposites of arranging information.
 One is what you see in a photograph, sculpture, painting or diagram:
 the bits of interest are arranged in two or three dimensions;
 you can study them from left to right, from down to top, diagonally,
@@ -11,17 +11,17 @@ or after a couple of pints, in a tentatively wavy, hesitant, spiralling motion.
 
 In opposition to this are music, speech, and writing (calligraphy excluded),
 where information comes to us not in space, but in time, in a linear,
-one-dimensional fashion. You have access to a single piece of information
+one-dimensional fashion. You only have access to very few pieces of information
 at any given time, and you cannot choose in which order you access them.
 This mode of interacting with the world is mostly auditory
 (writing, or orthography, is very closely related to spoken language,
 and is often considered secondary to it),
-while pie charts, diagrams, paintings and sculpture is more visual.
+while pie charts, diagrams, paintings and sculpture are more visual.
 
 Naturally, there are many things that combine 
 spatial and temporal, visual and auditory.
 The real world changes in time, but happens in space;
-video games and movies are also like this (although most frequently only have two spatial dimensions).
+video games and movies are also like this (although frequently only have two spatial dimensions).
 Reading words on paper or Braille, although linear on the large scale,
 involves countless look-aheads and backtracking with eyes and fingers.
 Understanding logic in computer code or formulae is much easier if one has access to multiple lines,
@@ -33,17 +33,75 @@ is that it suggests that a text, traditionally regarded temporal, auditory and l
 when it is artistic, acquires spatial and visual features.
 Actually, it suggests that it is only when it has some spatial structure
 that it can become artistic, that it can be literature
--- with poetry having a bit more of this spatial structure
-than prose (usually).
+-- with poetry, usually, having a bit more of this spatial structure
+than prose.
+
+==There's No Logic in Literature==
 
 To take this in a perhaps more surprising direction, as we shall see,
 this spatial structure may not only be an addition to the usual
-structure of everyday language, but it can actually
-supplant that structure.
+structure of everyday language, but it can actually supplant it.
+In particular, in certain cases it is unclear how much
+the logical structure of language is taken into account.
+As we often see in advertising and politics, merely
+mentioning something is enough to conjure it, even if
+it is preceded by a negation.
+In a surprise press conference, the Speaker may happen to say
+that "We have ruled out the possibility of any wrongdoing on
+the part of the shadow health secretary." This is enough
+to ensure that everyone is thinking of the possibility of
+that wrongdoing, and if it has not been public knowlegde,
+to make everyone wonder what the shadow secretary was suspected of.
 
-- logical structure, negation is disregarded, presence matters
-- Elizabeth Taylor
-- needed for non-rational effect?
+There is a similar effect in literature, for example
+in opening lines like
+"That morning grandma '''didn't''' put the gun in her handbag,"
+which not only emphasize the special event that gives rise to the whole action,
+but also suggests that what is negated is otherwise true,
+or in negative descriptions where the elements that are missing still
+appear in front of our eyes:
+
+<blockquote>
+He saw a road without cars in the middle of a stretch of land
+without grass or trees, under a sky without clouds or colour.
+</blockquote>
+
+While these examples are not unique to literary texts, as this effect
+is also noticeable in everyday language, its degree is different:
+in the description we will argue that "car", "grass", trees" and "clouds"
+are as present in our "image" built from the text as "road" and "land".
+This is why Shakespeare's famous sonnet works, which begins like this:
+
+: My mistress' eyes are nothing like the sun;
+: Coral is far more red than her lips' red;
+: If snow be white, why then her breasts are dun;
+: If hairs be wires, black wires grow on her head.
+
+Although we understand that the mistress is not like them, we still
+visualise the sun, the coral, the snow and the wires.
+
+In general, this applies to literary figures like similes and metaphors,
+where an element that is usually understood to be part of the scenery described
+is likened or identified with another element that isn't. In the following passage
+of positive description
+
+: His azure eyes floated aimlessly across the crater on the small foreign planet
+that spinned around its axis as fast as a Martian ballet dancer.
+
+we visualise "eyes", "crater", "planet" as well as "azure" and "Martian ballet dancer",
+while we know that the latter elements are not actually present in the reality being presented.
+
+Overall, it seems that in literature, presence matters more than anything else:
+if something is mentioned, it will affect us, not matter how zealously the author
+tells us that that thing is not actually there.
+This observation may be related to the idea that literature can affect us
+by circumventing some kind of rational filter in our minds.
+Rational thinking and logic go out of the window -- what remains are 
+the swirling, soft or loud and colourful impressions of the words they leave behind.
+
+
+See also:
+- [[View]] and [[vision]] in the wiki
 
 [[Book 000 Contents|Back to the contents]]
 

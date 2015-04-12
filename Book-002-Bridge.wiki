@@ -1,4 +1,7 @@
-
+[[Book 001 Intro|Previous: Foreword]]
+[[Book 003 How Not What|Next: Ask How, Not What]]
+[[Book 000 Contents|Contents]]
+----
 =Literature as a Bridge=
 
 It's often said that literature (or, in fact, art in general) talks about things in an indirect way,
@@ -32,9 +35,8 @@ if there are no images, then the text you're reading is a news report or a math 
 Clever, informative, just not art.
 But how can we be so sure and what exactly are these images? This is what we're going to explore.
 
-[[Book 000 Contents|Back to the contents]]
-
-TODO: Text is linear/temporal; image is spatial
-
 TODO: Explain experience / interpretation in the swamp
- 
+ ----
+[[Book 001 Intro|Previous: Foreword]]
+[[Book 003 How Not What|Next: Ask How, Not What]]
+[[Book 000 Contents|Contents]]

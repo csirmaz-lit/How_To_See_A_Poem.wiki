@@ -1,4 +1,6 @@
-
+[[Book 002 Bridge|Next: Literature as a Bridge]]
+[[Book 000 Contents|Contents]]
+----
 ==Foreword==
 
 I wrote this book for people like me, who are intrigued by literature and poetry,
@@ -43,4 +45,6 @@ So if you're one of those lucky people, you may still find something new in here
 And so, without further ado.
 
 
-[[Book 000 Contents|Back to the contents]]
+----
+[[Book 002 Bridge|Next: Literature as a Bridge]]
+[[Book 000 Contents|Contents]]

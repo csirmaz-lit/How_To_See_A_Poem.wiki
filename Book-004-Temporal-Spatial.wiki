@@ -1,5 +1,5 @@
-[[Book 003 How Not What|Previous: Ask How, Not What]]
-[[Book 999 Notes|Next: Notes]]
+[[Book 003 How Not What|Previous: Ask How, Not What]] / 
+[[Book 999 Notes|Next: Notes]] / 
 [[Book 000 Contents|Contents]]
 ----
 =Writing in Space=
@@ -113,6 +113,6 @@ See also:
 * [[View]] and [[vision]] in the wiki
 
 ----
-[[Book 003 How Not What|Previous: Ask How, Not What]]
-[[Book 999 Notes|Next: Notes]]
+[[Book 999 Notes|Next: Notes]] / 
+[[Book 003 How Not What|Previous: Ask How, Not What]] / 
 [[Book 000 Contents|Contents]]

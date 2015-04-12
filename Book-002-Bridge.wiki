@@ -1,5 +1,5 @@
-[[Book 001 Intro|Previous: Foreword]]
-[[Book 003 How Not What|Next: Ask How, Not What]]
+[[Book 001 Intro|Previous: Foreword]] / 
+[[Book 003 How Not What|Next: Ask How, Not What]] / 
 [[Book 000 Contents|Contents]]
 ----
 =Literature as a Bridge=
@@ -36,7 +36,7 @@ Clever, informative, just not art.
 But how can we be so sure and what exactly are these images? This is what we're going to explore.
 
 TODO: Explain experience / interpretation in the swamp
- ----
-[[Book 001 Intro|Previous: Foreword]]
-[[Book 003 How Not What|Next: Ask How, Not What]]
+----
+[[Book 003 How Not What|Next: Ask How, Not What]] / 
+[[Book 001 Intro|Previous: Foreword]] / 
 [[Book 000 Contents|Contents]]

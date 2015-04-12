@@ -3,8 +3,7 @@
 ----
 ==Notes==
 
-* The bridge image is a part of Wilson Carmichael's painting
-"Victoria Bridge over the River Wear" (1838)
+* The bridge image is a part of Wilson Carmichael's painting "Victoria Bridge over the River Wear" (1838)
 
 * The navigation icons are from http://led24.de/iconset/
 

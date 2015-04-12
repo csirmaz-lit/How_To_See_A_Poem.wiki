@@ -1,6 +1,6 @@
-[[Book 001 Intro|Previous: Foreword]] / 
-[[Book 003 How Not What|Next: Ask How, Not What]] / 
-[[Book 000 Contents|Contents]]
+[[Book 001 Intro|<img src="images/arrow_left.png"/> Previous: Foreword]] / 
+[[Book 003 How Not What|<img src="images/arrow_right.png"/> Next: Ask How, Not What]] / 
+[[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]
 ----
 =Literature as a Bridge=
 
@@ -37,6 +37,6 @@ But how can we be so sure and what exactly are these images? This is what we're 
 
 TODO: Explain experience / interpretation in the swamp
 ----
-[[Book 003 How Not What|Next: Ask How, Not What]] / 
-[[Book 001 Intro|Previous: Foreword]] / 
-[[Book 000 Contents|Contents]]
+[[Book 003 How Not What|<img src="images/arrow_right.png"/> Next: Ask How, Not What]] / 
+[[Book 001 Intro|<img src="images/arrow_left.png"/> Previous: Foreword]] / 
+[[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]

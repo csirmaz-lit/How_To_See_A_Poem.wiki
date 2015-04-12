@@ -1,5 +1,5 @@
-[[Book 002 Bridge|Next: Literature as a Bridge]] / 
-[[Book 000 Contents|Contents]]
+[[Book 002 Bridge|<img src="images/arrow_right.png"/> Next: Literature as a Bridge]] / 
+[[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]
 ----
 ==Foreword==
 
@@ -46,5 +46,5 @@ And so, without further ado.
 
 
 ----
-[[Book 002 Bridge|Next: Literature as a Bridge]] / 
-[[Book 000 Contents|Contents]]
+[[Book 002 Bridge|<img src="images/arrow_right.png"/> Next: Literature as a Bridge]] / 
+[[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]

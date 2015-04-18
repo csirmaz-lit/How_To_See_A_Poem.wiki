@@ -1,0 +1,64 @@
+[[Book 004 Temporal Spatial|<img src="images/arrow_left.png"/> Previous: Writing in Space]] / 
+[[Book 999 Notes|<img src="images/arrow_right.png"/> Next: Notes]] / 
+[[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]
+----
+=How Does Artwork?=
+
+We generally have a sense that artistic use of language is somehow different
+from legal, scientific, colloquial or everyday uses.
+As with almost everything, this difference is more quantitative than qualitative,
+that is, artisticness is not a unique property that a text either has or has not,
+but there is a scale of language uses ranging from the artistic to the direct
+(scientific, everyday, etc.) where certain features of language
+are more emphasized or made more use of on one end than the other.
+
+In this book, with the notion of images, various layers, spatial language and so on
+we try to discover and describe these features.
+But can we say something about the reason behind making language so complicated,
+the reason why so much time and effort has been and is going into
+crafting texts that are often obscure, and are baffling for many of us?
+
+In high school I participated in an experiment that I think points toward this reason.
+The experiment was conducted by our literature teacher, the late Ms Eva Babits.
+She mentioned that she encountered this during her readings,
+but despite my best efforts I have not been able to trace this experiment to its source yet.
+
+I would encourage you to try this experiment yourself;
+all you will need is a small piece of paper and a pen or a pencil.
+It has two parts, and takes only five minutes or less, but you would need to make sure
+that you do these as fast as possible, and always by focusing on the current question only.
+I have added horizontal lines to the text below where you would need to stop reading
+until you have noted your answer to the question.
+
+So, let's begin!
+
+----
+
+Please read the following short tale.
+
+There was a '''girl''' in love with a '''boy'''. The '''girl''' visited the '''boy''' every day,
+and, as she had to cross a river, she paid a fare to the '''boatman''' to carry her
+across the water.  One day, however, she ran out of money.  She begged the
+'''boatman''' to let her get to her love, but the '''boatman''' refused to do so for
+free.  So she went to a '''banker''' to get a small loan, but the '''banker''' made it
+clear that the only way she could get the money was by sleeping with him. 
+In her despair, she visited the '''sage''' and asked him for advice.  The '''sage'''
+replied: "Do as you like." In the end, the '''girl''' agreed to sleep with the
+'''banker''', managed to pay the '''boatman''' and visit her true love.  But when the '''boy'''
+heard what she had done, he broke up with her and said that he wanted
+nothing to do with a '''girl''' who'd lost her dignity.
+
+Now please put the characters in the tale in order of...
+
+TODO
+
+The task was to put the characters (GIRL, BOY, BOATMAN, BANKER, SAGE) in
+order of sympathy.  (If you want to do the experiment yourself, do this
+now.)
+
+The next step was to create a list of the following concepts ordering them
+by importance: WISDOM, LOVE, WEALTH, SENSUALITY, MORALITY.
+----
+[[Book 999 Notes|<img src="images/arrow_right.png"/> Next: Notes]] / 
+[[Book 004 Temporal Spatial|<img src="images/arrow_left.png"/> Previous: Writing in Space]] / 
+[[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]

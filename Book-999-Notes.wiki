@@ -1,4 +1,4 @@
-[[Book 004 Temporal Spatial|<img src="images/arrow_left.png"/> Previous: Writing in Space]] / 
+[[Book 005 How Does Artwork|<img src="images/arrow_left.png"/> Previous: How Does Artwork?]] / 
 [[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]
 ----
 ==Notes==
@@ -8,5 +8,5 @@
 * The navigation icons are from http://led24.de/iconset/
 
 ----
-[[Book 004 Temporal Spatial|<img src="images/arrow_left.png"/> Previous: Writing in Space]] / 
+[[Book 005 How Does Artwork|<img src="images/arrow_left.png"/> Previous: How Does Artwork?]] / 
 [[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]

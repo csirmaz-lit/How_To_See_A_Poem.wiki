@@ -1,5 +1,5 @@
 [[Book 003 How Not What|<img src="images/arrow_left.png"/> Previous: Ask How, Not What]] / 
-[[Book 999 Notes|<img src="images/arrow_right.png"/> Next: Notes]] / 
+[[Book 005 How Does Artwork|<img src="images/arrow_right.png"/> Next: How Does Artwork?]] / 
 [[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]
 ----
 =Writing in Space=
@@ -113,6 +113,6 @@ See also:
 * [[View]] and [[vision]] in the wiki
 
 ----
-[[Book 999 Notes|<img src="images/arrow_right.png"/> Next: Notes]] / 
+[[Book 005 How Does Artwork|<img src="images/arrow_right.png"/> Next: How Does Artwork?]] / 
 [[Book 003 How Not What|<img src="images/arrow_left.png"/> Previous: Ask How, Not What]] / 
 [[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]

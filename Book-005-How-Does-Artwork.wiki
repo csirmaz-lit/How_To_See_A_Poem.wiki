@@ -2,6 +2,7 @@
 [[Book 999 Notes|<img src="images/arrow_right.png"/> Next: Notes]] / 
 [[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]
 ----
+
 =How Does Artwork?=
 
 We generally have a sense that artistic use of language is somehow different
@@ -48,16 +49,115 @@ replied: "Do as you like." In the end, the '''girl''' agreed to sleep with the
 heard what she had done, he broke up with her and said that he wanted
 nothing to do with a '''girl''' who'd lost her dignity.
 
-Now please put the characters in the tale in order of...
+Please put the characters in the tale in the order of how sympathetic they are to you.
+In order of appearance, they were: girl, boy, boatman, banker, sage.
+Please note your order on the paper and turn over the piece of paper.
 
-TODO
+----
 
-The task was to put the characters (GIRL, BOY, BOATMAN, BANKER, SAGE) in
-order of sympathy.  (If you want to do the experiment yourself, do this
-now.)
+Now please put the following concepts in order of importance (to you).
+The concepts, in alphabetical order, are:
+love, morality, sensuality, wealth, wisdom.
 
-The next step was to create a list of the following concepts ordering them
-by importance: WISDOM, LOVE, WEALTH, SENSUALITY, MORALITY.
+----
+
+The experiment is now over, and to evaluate the results, we are going to
+compare the two lists on the basis that in the story, the girl personified love,
+the boy personified morality, the boatman -- wealth, the banker -- sensuality, and
+the sage -- wisdom.
+As with any allegory (especially such a short one), the personifications are not perfect,
+but I hope you agree that the characters acted mainly according to the principles
+or concepts associated with them.
+
+In our class, everyone had marked differences between their two lists, and Babits
+suggested that this is often the case. For example, almost invariably everyone
+ranked love as the most and wealth as the least important concept,
+but the boatman (wealth) was seen as a quite sympathetic figure, and the girl (love) not so.
+According to Babits, everyone learns a value system that defines what 
+principles or behaviour one considers important or desirable in life,
+and the fact that the two lists can be so different shows that one
+possesses not one, but two such systems.
+The order of concepts is controlled by the conceptual value system,
+while the order of characters by a separate, '''experimental''' value system.
+
+According to Babits, the differences between the two are caused by the different ways they are learnt.
+The conceptual value system echoes verbal messages we receive from our role models and society.
+"All you need is love," we hear often, along with "Money can't buy happiness."
+Conceptual messages like these ensure that when we are asked, we reply that of course
+love is more important than wealth.
+However, our actual experiences often tell a different story.
+Difficult financial situations can cause emotional stress and instability, and often
+contribute to the breaking up of marriages and families -- wealth is effectively
+overriding love.
+We understand that the boatman rated wealth higher than love, but we usually find
+no problem with that: in today's world, we don't expect service providers to
+be compassionate, only fair.
+These first-hand experiences shape our experimental value systems, and it is according
+to this system that we judge others, including the characters in the story.
+
+Babits also suggested that later in life, we often realise the discrepancy between
+the two systems and adjust them to match. We either re-evaluate our experiences and
+what we really find important, or we change what we say, and stop lying to others
+(and, most importantly) to ourselves about what we think.
+However, as teenagers that we were at the time of the experiment, we ended up
+with two markedly different lists staring at us back from our sheets.
+
+But perhaps to most interesting suggestion by Babits was that
+even though we use the conceptual values when we talk,
+we act according to the experimental value system.
+This is a good thing, as then we act according to what we experience,
+and not according to the often misleading things others tell us.
+But often one just does not have enough experience to know
+how to act or behave in certain situations.
+How can we provide them with more experience?
+How can we shape their experimental value system, if mere words apparently cannot do that?
+The answer is art in general, and, in our case, literature.
+
+We can simply invert our experiment and say that if our tale (words)
+manages to map one's experimental value system, than it also has
+the capacity to interact with it and change it
+by creating an alternative reality via identification with the characters.
+I believe that this is the ultimate aim of art in general:
+to provide experience about real-life situations
+without actually putting us in harm's way.
+We need art because everyday language, as demonstrated by this experiment,
+cannot influence our experimental value systems.
+
+In the case of literature, or artistic use of language, we have the added complexity
+that its form looks just like that of everyday language, yet apparently
+one is capable of influencing our experimental values, why the other cannot.
+I believe that this capability, or the ability to provide experience,
+does not solely depend on presenting characters the reader can identify with.
+I believe that even descriptive poems without characters or conflict,
+like abstract expressionist paintings, also provide experience,
+and that, as we shall see, this ability has something to do with elements in the text
+forming a psudo-spatial structure and lose most of the logical structure they had.
+
+And we can go further. Based on the experience that it is often difficult
+to remove ourselves from the effect of a haunting poem or novel,
+I would suggest that this spatial structure forms in an area of our minds we could call the subconscious.
+It certainly feels much simpler to dismiss a claim or suggestion
+put forward in everyday, scientific, legal, etc. language, which, based on the above, we can call conceptual language.
+It is as if we had a rational "sieve" which is capable of evaluating
+statements we hear or read, and artistic language had the ability to circumvent this sieve
+and act on our minds even though most of the time, it makes no logical sense.
+
+No wonder then that at the level which artistic language acts, there is no logical processing,
+and the logical structure of language is mostly lost.
+These observations are echoed by Coleridge's term
+[http://en.wikipedia.org/wiki/Suspension_of_disbelief suspension of disbelief],
+required for interpreting any fictional work,
+as apparently we are not bothered by the fact that the fictional world is
+different from our own, and we do not even attempt to evaluate whether
+statements in a fictional work are true or false.
+We may also some thoughts behind [http://en.wikipedia.org/wiki/Northrop_Frye Northrop Frye]'s
+assertion, in his [http://en.wikipedia.org/wiki/Anatomy_of_Criticism "Polemical Introduction"]
+that "all the arts are dumb" -- they do not function or speak in everyday language
+and cannot be described in or by everyday, conceptual language.
+
+See also
+* [http://epcsirmaz.blogspot.co.uk/2012/08/on-how-literature-works.html On how literature works]
+
 ----
 [[Book 999 Notes|<img src="images/arrow_right.png"/> Next: Notes]] / 
 [[Book 004 Temporal Spatial|<img src="images/arrow_left.png"/> Previous: Writing in Space]] / 

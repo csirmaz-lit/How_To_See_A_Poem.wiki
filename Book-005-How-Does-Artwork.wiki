@@ -11,7 +11,7 @@ As with almost everything, this difference is more quantitative than qualitative
 that is, artisticness is not a unique property that a text either has or has not,
 but there is a scale of language uses ranging from the artistic to the direct
 (scientific, everyday, etc.) where certain features of language
-are more emphasized or made more use of on one end than the other.
+are more emphasised or made more use of on one end than the other.
 
 In this book, with the notion of images, various layers, spatial language and so on
 we try to discover and describe these features.
@@ -134,7 +134,7 @@ does not solely depend on presenting characters the reader can identify with.
 I believe that even descriptive poems without characters or conflict,
 like abstract expressionist paintings, also provide experience,
 and that, as we shall see, this ability has something to do with elements in the text
-forming a psudo-spatial structure and lose most of the logical structure they had.
+forming a pseudo-spatial structure and lose most of the logical structure they had.
 
 And we can go further. Based on the experience that it is often difficult
 to remove ourselves from the effect of a haunting poem or novel,

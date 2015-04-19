@@ -69,10 +69,13 @@ As with any allegory (especially such a short one), the personifications are not
 but I hope you agree that the characters acted mainly according to the principles
 or concepts associated with them.
 
-In our class, everyone had marked differences between their two lists, and Babits
+In our class, everyone had marked differences between the orders on their two lists, and Babits
 suggested that this is often the case. For example, almost invariably everyone
 ranked love as the most and wealth as the least important concept,
 but the boatman (wealth) was seen as a quite sympathetic figure, and the girl (love) not so.
+
+<img src="images/value_systems.png"/>
+
 According to Babits, everyone learns a value system that defines what 
 principles or behaviour one considers important or desirable in life,
 and the fact that the two lists can be so different shows that one

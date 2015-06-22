@@ -78,7 +78,7 @@ the out-addressee, the reader, would not be able to understand the in-message, t
 But who is the in-addressee? It looks easy to say that is the intratextual reader,
 the reader constructed by or represented in the text, but two observations complicate this simplistic answer.
 First of all, quite obviously all communications described or simulated in a text are intended for the audience, the
-out-addresse, so it seems superfluous to maintain that the in-addressee is separate from the out one.
+out-addressee, so it seems superfluous to maintain that the in-addressee is separate from the out one.
 (Of course, in the case of communications originating from characters, it is very easy to determine who their addressee is
 if, in the world of the text, they are talking to another character.)
 
@@ -92,7 +92,7 @@ This circle may be related to the message becoming quite self-reflexive, which J
 of artistic texts.
 
 It is also quite interesting to see that this model conveniently connects a number of theories about artistic or literary texts.
-Jakobson regards narration and relating character's words as ''quasi-quotation'': quoting a communciation, but not really, as
+Jakobson regards narration and relating character's words as ''quasi-quotation'': quoting a communication, but not really, as
 the addressee of the quoted message is quite conspicuously missing. Michel Foucault uses the term ''quasi-discourse,'' and Brett Bourbon,
 in his ''Finding a Replacement for the Soul,'' says that fiction is not meant to be true, but they are not lies, either; instead,
 he sees a way out by suggesting that they are quoted, but they lack an original speaker.
@@ -108,9 +108,9 @@ runs more or less alongside those of great thinkers. After all, this is also how
 do not invalidate but extend the scope of or refine existing laws -- after all, the theory of relativity does not mean
 that suddenly apples fall upwards. And progress is by working our way to more and more fundamental laws that merge
 more and more separate laws and observations: now we discover that magnetic and electric forces are really the same, then that particles are waves
-are not disctinct, and so on. In other words, understanding is not answering the ultimate why's; it is connecting
+are not distinct, and so on. In other words, understanding is not answering the ultimate why's; it is connecting
 dots of our knowledge to get, hopefully, the bigger picture. When we understand more of gravity we mean that we
-realise the connection between the falling apple and the Earth revolving around the Sun, not understaing why gravity is there
+realise the connection between the falling apple and the Earth revolving around the Sun, not understanding why gravity is there
 in the first place. Connections, connections -- they are important, and not only on Facebook.)
 
 Apart from these, what this model immediately gives us is places in the text we could look at if we're interesting in

@@ -1,5 +1,5 @@
 [[Book 004 Temporal Spatial|<img src="images/arrow_left.png"/> Previous: Writing in Space]] / 
-[[Book 999 Notes|<img src="images/arrow_right.png"/> Next: Notes]] / 
+[[Book 006 Author Who|<img src="images/arrow_right.png"/> Next: Author Who?]] / 
 [[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]
 ----
 
@@ -162,6 +162,6 @@ See also
 * [http://epcsirmaz.blogspot.co.uk/2012/08/on-how-literature-works.html On how literature works]
 
 ----
-[[Book 999 Notes|<img src="images/arrow_right.png"/> Next: Notes]] / 
+[[Book 006 Author Who|<img src="images/arrow_right.png"/> Next: Author Who?]] / 
 [[Book 004 Temporal Spatial|<img src="images/arrow_left.png"/> Previous: Writing in Space]] / 
 [[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]

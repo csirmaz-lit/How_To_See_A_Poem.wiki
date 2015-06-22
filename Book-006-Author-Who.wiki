@@ -1,4 +1,7 @@
-
+[[Book 005 How Does Artwork|<img src="images/arrow_left.png"/> Previous: How Does Artwork?]] / 
+[[Book 999 Notes|<img src="images/arrow_right.png"/> Next: Notes]] / 
+[[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]
+----
 =Author Who?=
 
 In one of the classrooms in the university where I studied someone was very keen on
@@ -121,3 +124,7 @@ has a counterpart, a representation inside the artwork, the intratextual narrato
 See also:
 
 * [http://www.epcsirmaz.com/?q=browning#_Toc148879145 A Theory of Embedded Communicative Schemes]
+----
+[[Book 999 Notes|<img src="images/arrow_right.png"/> Next: Notes]] / 
+[[Book 005 How Does Artwork|<img src="images/arrow_left.png"/> Previous: How Does Artwork?]] / 
+[[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]

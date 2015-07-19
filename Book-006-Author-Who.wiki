@@ -100,7 +100,8 @@ the addressee of the quoted message is quite conspicuously missing. Michel Fouca
 in his ''Finding a Replacement for the Soul,'' says that fiction is not meant to be true, but they are not lies, either; instead,
 he sees a way out by suggesting that they are quoted, but they lack an original speaker.
 
-(As a quick aside let me explain why I think such connections are important.
+<blockquote>
+As a quick aside let me explain why I think such connections are important.
 All theories and investigations try to explain or at least approach an interesting phenomenon; in this case, literature.
 If we believe that there ''is'' something to investigate, that is, there is something common in what happens
 to me or you or Derrida when reading a Shakespeare-sonnet, then our observations cannot contradict each other completely.
@@ -114,7 +115,8 @@ more and more separate laws and observations: now we discover that magnetic and 
 are not distinct, and so on. In other words, understanding is not answering the ultimate why's; it is connecting
 dots of our knowledge to get, hopefully, the bigger picture. When we understand more of gravity we mean that we
 realise the connection between the falling apple and the Earth revolving around the Sun, not understanding why gravity is there
-in the first place. Connections, connections -- they are important, and not only on Facebook.)
+in the first place. Connections, connections -- they are important, and not only on Facebook.
+</blockquote>
 
 Apart from these, what this model immediately gives us is places in the text we could look at if we're interesting in
 the extratextual author, as we have seen that anything outside the story or narration like titles, mottos, forewords, etc.

@@ -1,4 +1,4 @@
-[[Book 006 Author Who|<img src="images/arrow_left.png"/> Previous: Author Who?]] / 
+[[Book 007 What Survives Reading|<img src="images/arrow_left.png"/> Previous: What Survives Reading?]] / 
 [[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]
 ----
 ==Notes==
@@ -8,5 +8,5 @@
 * The navigation icons are from http://led24.de/iconset/
 
 ----
-[[Book 006 Author Who|<img src="images/arrow_left.png"/> Previous: Author Who?]] / 
+[[Book 007 What Survives Reading|<img src="images/arrow_left.png"/> Previous: What Survives Reading?]] / 
 [[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]

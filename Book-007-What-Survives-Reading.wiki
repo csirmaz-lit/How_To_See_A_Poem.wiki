@@ -1,3 +1,7 @@
+[[Book 006 Author Who|<img src="images/arrow_left.png"/> Previous: Author Who?]] / 
+[[Book 999 Notes|<img src="images/arrow_right.png"/> Next: Notes]] / 
+[[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]
+----
 =What Survives Reading?=
 
 So far we have suggested that writing and reading a piece of literature is like crossing the gap between the author and reader
@@ -46,3 +50,7 @@ TODO
 * Lyrical I, global exhibit
 * Connections, see also
 * metathesis
+----
+[[Book 999 Notes|<img src="images/arrow_right.png"/> Next: Notes]] / 
+[[Book 006 Author Who|<img src="images/arrow_left.png"/> Previous: Author Who?]] / 
+[[Book 000 Contents|<img src="images/bookmark_book.png"/> Contents]]

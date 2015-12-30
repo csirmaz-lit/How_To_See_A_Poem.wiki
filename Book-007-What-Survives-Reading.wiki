@@ -37,7 +37,7 @@ which we have mentioned earlier. We will discuss these approaches a bit later.
 
 At the same time, it is also clear that when we read some literature, we get more than this sea of minemes;
 that these minemes, despite the lack of logical structures, organise themselves into manageable collections.
-In our model we try to describe this phenomenon by introducing the notion of [[images]].
+In our model we try to describe this phenomenon by introducing the notion of [[image|images]].
 
 Our definition of an image is simple and flexible. An image is a collection of minemes that help
 to describe, or even, to a certain extent, visualise, a mineme at the centre of this structure, which

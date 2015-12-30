@@ -14,7 +14,7 @@ the text we see?
 ==The Building Blocks: Minemes==
 
 If we take away the logical relationships and connections in a text like negation, causation, the sub- and coordination
-of clauses, then what we are left with are fragments of words and short phrases I'll call [[minemes]].
+of clauses, then what we are left with are fragments of words and short phrases I'll call [[mineme]]s.
 Focusing on these is useful because most of the time, these are quite visual, like
 "heavy mahogany door", "face", "distort", "lemon"
 in

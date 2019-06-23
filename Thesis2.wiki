@@ -4,7 +4,7 @@ The Tomb of the Author in Robert Browning&#8217;s Dramatic Monologues by El&#337
 
 [[Thesis1|Previous section]]
 
-## <a name="Toc148879146"></a>2.5 A Representational Framework 
+==<a name="Toc148879146"></a>2.5 A Representational Framework ==
 
  
 
@@ -32,7 +32,9 @@ The linguistically coded nature of layer II in Potebnja&#8217;s theory possibly 
 
 Similarly to Potebnja, I regard one of the central structural building-block of layer II the <b>image.</b> In the present framework, it functions as a sample structure with which it is attempted to analyse and describe the structures on layer II. Potebnja goes as far as equating image with the internal form (layer II) (Fizer 40). Describing the threefold structure of the <i>word</i> and the <i>work,</i> however, 
 
-> [w]hile it was relatively simple to define the internal form of the word, inasmuch as Potebnja equated it with its etymon, the image of the work of poetic art eluded an easy definition. His theory, in spite of the central importance of internal form, gave no definition of the image. (Fizer 40&#8211;41)
+<blockquote>
+[w]hile it was relatively simple to define the internal form of the word, inasmuch as Potebnja equated it with its etymon, the image of the work of poetic art eluded an easy definition. His theory, in spite of the central importance of internal form, gave no definition of the image. (Fizer 40&#8211;41)
+</blockquote>
 
 My definition of the image is relatively simple and flexible. It is a set of related elements,<a href="#ftn6" name="ftnref6"><sup>[6]</sup></a> with a special element, the <b>imaged</b> at its centre, which is described and enriched by the others related to it. 
 
@@ -40,9 +42,13 @@ This framework goes further, however, in forcing a prescribed structural set-up 
 
 Potebnja&#8217;s &#8216;main image&#8217; might be related to my &#8216;base image,&#8217; however, as the following excerpts show, main image, for Potebnja, is an idea that precedes the work, or a complex which consists of subordinate images. 
 
-> A complex artistic work is exactly the same kind of development of the main image as the complex sentence is the development of one emotional image (qtd. in Fizer 45)
+<blockquote>
+A complex artistic work is exactly the same kind of development of the main image as the complex sentence is the development of one emotional image (qtd. in Fizer 45)
+</blockquote>
 
-> Individual images, in order to yield content, are to be arranged in some relation of subordination and interdependence. The main image is either a complex that consists of subordinates or an idea of the intended object, graspable in the sensibly perceptible form. (Fizer 45)
+<blockquote>
+Individual images, in order to yield content, are to be arranged in some relation of subordination and interdependence. The main image is either a complex that consists of subordinates or an idea of the intended object, graspable in the sensibly perceptible form. (Fizer 45)
+</blockquote>
 
 While I agree with Potebnja that inter-image relations are necessary, in my framework, the base image is an image on its own, which is merely related to other images. It is not lifted out of the hierarchy and out of layer II, as an emotional image is lifted out of a sentence or an idea of an object from the set of images. In my framework, the base image is homogeneous with the rest of the images. 
 
@@ -66,7 +72,7 @@ This suggestion clearly differs from Robert Langbaum&#8217;s suggestion on the e
 
 Based on the suggestion that the lyrical I and the imaged are representations, however, their equality could be applied to the represented layer, layer III. In other words, my suggestion would entail that the Author is the theme in dramatic monologues. This, inferred proposition shall also be discussed, especially from the point of view of the irrecoverableness of layer III. 
 
-## <a name="Toc148879147"></a>2.6 Conclusion 
+==<a name="Toc148879147"></a>2.6 Conclusion ==
 
 Based on my brief review of texts announcing the death of the Author it can, I think, be suggested that the direct application of these theories to literary texts is made problematic by two considerations. First, as Burke&#8217;s deconstructionist attempts show, the problematic nature of anti-authorial arguments surface when the status of the their texts is considered. If applied directly to literary texts not addressing the problem of the Author, they appear either to relapse into a prescriptive methodological argument excluding the Author from the scope of analyses, or into an argument which suggests little of the death or the survival of the extratextual Author as it addresses primarily the status of a transcendental entity. Second, many anti-authorial texts appear not to uphold meticulously a distinction between the various types of Authors the existence of which could be considered, required or prohibited in literary discourses. 
 
@@ -76,15 +82,15 @@ The analyses of specific literary works in which I investigate to what extent th
 
  
 
-# <a name="Toc148879148"></a>3 The Practice of the Dramatic Monologue 
+=<a name="Toc148879148"></a>3 The Practice of the Dramatic Monologue =
 
 The dramatic monologue, in particular, offers itself as an especially challenging genre on which anti-authorial arguments can be tested as&#8212;on the first level of approximation&#8212;the Author is usually regarded to be hidden in or absent from these artworks to an exceptional degree. I have selected the poems to be analysed from Robert Browning&#8217;s oeuvre as he authored a wide variety of dramatic monologues. Concentrating on a single Author also has the benefits of having to trace only one extratextual, biographical entity in the analyses. 
 
 Before proceeding to the readings, let me briefly consider some possible definitions of the genre of the dramatic monologue as they may well provide an insight into how the various Author-related entities are treated. Some suggestions in these arguments shall also be tested during the readings. Also, as I shall consider other readings, both contemporary and later, beside my analyses, let me also briefly summarize general reactions and approaches to dramatic monologues in the Victorian era. 
 
-## <a name="Toc148879149"></a>3.1 The Dramatic Monologue 
+==<a name="Toc148879149"></a>3.1 The Dramatic Monologue ==
 
-### <a name="Toc148879150"></a>A. Defining the Dramatic Monologue 
+===<a name="Toc148879150"></a>A. Defining the Dramatic Monologue ===
 
 Glennis Byron&#8217;s book titled <i>Dramatic Monologue</i> offers a lengthy review of the history of the definition of the genre. Her review starts with Beth Sessions&#8217; influential article published in 1947 (8), which, however, is based on a book of the same author published in 1933 (Langbaum 76). Sessions described seven required characteristics of dramatic monologues, and regards poems not meeting all of these requirements as imperfect examples of the genre (Byron 8&#8211;10). Unsurprisingly, <i>the</i> perfect dramatic monologue is Robert Browning&#8217;s <i>My Last Duchess,</i> which did indeed meet the established criteria. Notably, Sessions&#8217; approach is vehemently criticised by Robert Langbaum, whose definition(s) of the dramatic monologue shall be considered in the next section in detail. 
 

@@ -4,39 +4,43 @@ The Tomb of the Author in Robert Browning&#8217;s Dramatic Monologues by El&#337
 
 [[Thesis4|Previous section]]
 
-#### <a name="Toc148879165"></a>A.2 Reading Outside the Text 
+====<a name="Toc148879165"></a>A.2 Reading Outside the Text ====
 
 The original contexts of the Biblical allusions are also worth taking into consideration. While both the allusion in line 51 (&#8220;Swift as a weaver&#8217;s shuttle fleet our years&#8221;) to Job 7.6 (&#8220;My days are swifter than a weaver&#8217;s shuttle, and are spent without hope&#8221; [Authorized Version]) and the one in line 101 (&#8220;Evil and brief hath been my pilgrimage&#8221;) to Genesis 47.9: 
 
-> And Jacob said unto Pharaoh, The days of the years of my pilgrimage <i>are</i> an hundred and thirty years: few and evil have the days of the years of my life been, and have not attained unto the days of the years of the life of my fathers in the days of their pilgrimage. (Authorized Version Gen 47.9)
+<blockquote>
+And Jacob said unto Pharaoh, The days of the years of my pilgrimage <i>are</i> an hundred and thirty years: few and evil have the days of the years of my life been, and have not attained unto the days of the years of the life of my fathers in the days of their pilgrimage. (Authorized Version Gen 47.9)
+</blockquote>
 
 express, on the surface, grief over the shortness and hopelessness of life&#8212;in themselves surprising as they are uttered by a bishop&#8212;their original contexts appear to provide extra twists. Job utters the quoted sentence in an answer to Eliphaz (Authorized Version Job 4&#8211;5); his argument is to be answered by Bildad (Authorized Version Job 8). Against the arguments of Eliphaz and Bildad suggesting that God is righteous, therefore Job must have sinned thus deserving his misfortunes, Job claims that he does not understand the causes of the tragedies that befell him. While his belief is unfaltering, his speech may be read as questioning, to a certain extent, God&#8217;s actions, expecting him to help: &#8220;Then thou scarest me with dreams, and terrifiest me through visions: / So that my soul choseth strangling, <i>and</i> death rather than life&#8221; (Authorized Version Job 7.14&#8211;15); &#8220;And why dost thou not pardon my transgression, and take away mine iniquity? for now shall I sleep in the dust; and thou shalt seek me in the morning, but I <i>shall</i> not <i>be&#8221;</i> (Authorized Version Job 7.21). A sentence taken from this argument may well portray the Bishop as identifying himself with Job&#8217;s position at this point in his narrative&#8212;as a person at odds with God. The second half of Jacob&#8217;s speech to Pharaoh also appears to condemn the Bishop: it is, via his temporary identification with Jacob, himself, who appears to say&#8212;had he finished the quotation&#8212;that in ways he is less than his forefathers, that is, his predecessors. 
 
 In my reading, these subtle ironies&#8212;if they were indeed intended and it is not only in my reading that they surfaced&#8212;also hint an unfavourable judgment on the Bishop, and increase a perceivable Authorial presence in the poem. 
 
-### <a name="Toc148879166"></a>B. Reading Reading 
+===<a name="Toc148879166"></a>B. Reading Reading ===
 
 William Stigand&#8217;s reading of the poem is particularly interesting as he considers the monologue a manifestation of the opinion of the Author: 
 
-> [I]n the &#8216;Bishop ordering his Tomb&#8217; on his death-bed we never lose the peculiar accents of Mr. Browning&#8217;s quaintness for a moment. It is, for example, Mr. Browning who is speaking through the Bishop&#8217;s mouth when he says&#8212;<br>&nbsp;&nbsp;&nbsp;And then how I shall lie through centuries,<br>&nbsp;&nbsp;&nbsp;And hear the blessed mutter of the mass,<br>&nbsp;&nbsp;&nbsp;And see God made and eaten all day long,<br>&nbsp;&nbsp;&nbsp;And feel the steady candle-flame, and taste<br>&nbsp;&nbsp;&nbsp;Good strong thick stupifying [sic] incense smoke! [ll. 80&#8211;84]<br>These lines have a characteristic aptness about them, but no bishop would describe Church ceremonies in this way. (253) 
+<blockquote>
+[I]n the &#8216;Bishop ordering his Tomb&#8217; on his death-bed we never lose the peculiar accents of Mr. Browning&#8217;s quaintness for a moment. It is, for example, Mr. Browning who is speaking through the Bishop&#8217;s mouth when he says&#8212;
+</blockquote><br>&nbsp;&nbsp;&nbsp;And then how I shall lie through centuries,<br>&nbsp;&nbsp;&nbsp;And hear the blessed mutter of the mass,<br>&nbsp;&nbsp;&nbsp;And see God made and eaten all day long,<br>&nbsp;&nbsp;&nbsp;And feel the steady candle-flame, and taste<br>&nbsp;&nbsp;&nbsp;Good strong thick stupifying [sic] incense smoke! [ll. 80&#8211;84]<br>These lines have a characteristic aptness about them, but no bishop would describe Church ceremonies in this way. (253) 
 
 Stigand sees the Author surface at a point which I have also listed in my reading. However, my reading of the poem suggested that Authorial presence in general is not so perceivable as Stigand claims. 
 
 Nathan A. Cervo&#8217;s reading is also worth citing, as he appears to point out another point of Authorial presence. His reading is based on contrasting Browning&#8217;s poem to some passages from Saint Anselm&#8217;s (1033/34&#8211;1109) works suggesting that the name &#8216;Anselm&#8217; in Browning&#8217;s poem alludes to the historical person. He suggests that the dramatic monologue presents a parody, in a sense, of the teachings of Saint Anselm. By this extratextual source, like by the contexts of Biblical allusions, the Speaker appears to be judged; he is regarded as a &#8220;grotesque parody&#8221; (205). While Cervo does not attribute this possible interplay between the cited texts to the Author, I think it again slightly enhances a feeling of Authorial control traceable throughout the poem. 
 
-### <a name="Toc148879167"></a>C. Conclusion 
+===<a name="Toc148879167"></a>C. Conclusion ===
 
 In <i>The Bishop Orders His Tomb,</i> therefore, the pattern of Authorial presence is similar to that in <i>My Last Duchess.</i> While generally the extratextual Author remains inaccessible, it, nevertheless, proved to be possible to read the (an) Author out of the poem and pinpoint the structural characteristics which, it seems, may have contributed to the Authorial control felt by, for example, William Stigand as expressed in his reading. Despite the fact that the portions of the text I pointed out in my reading appear to secure the existence of the Author, it, as suggested by the fact that the metathesis was found to be wide, remains in the background throughout. 
 
 Unlike <i>My Last Duchess,</i> the interpretation of this poem appears not to cause or have caused special problems. A (re)constructed Authorial intention needs not to be cited as it seemed it was needed in the case of the previous poem to deal with the dubious probability and consciousness of the utterance. That the interpretation of the Bishop is seemingly so straightforward, however, raises the suspicion whether it is not the result of an interpretation successfully hinted for the Readers by an Author behind the Speaker. In my view, the interpretation of this poem is made not so complicated by the choice of its imaged and the fact that knowledge about values and lifestyles related to the Christian religion is shared by 21st-century and Victorian audiences. In this respect, these audiences appear to belong to one interpretative community. As the choice of the imaged and the Speaker is under Authorial control, this suggestion, along with the other points of Authorial presence, makes the Author an entity which cannot be, in my reading, circumvented in this poem. 
 
-## <a name="Toc148879168"></a>3.5 <i>Andrea del Sarto</i> 
+==<a name="Toc148879168"></a>3.5 <i>Andrea del Sarto</i> ==
 
 <i>Andrea del Sarto</i> was first published in 1855 in Browning&#8217;s collection titled <i>Men and Women.</i> Based primarily on Giorgio Vasari&#8217;s account of the Florentine painter, the poem illuminates Andrea&#8217;s failure in his art, the bad influence of his wife and his own weakness to alter his situation. 
 
-### <a name="Toc148879169"></a>A. Reading 
+===<a name="Toc148879169"></a>A. Reading ===
 
-#### <a name="Toc148879170"></a>A.1 An Intratextual Reading 
+====<a name="Toc148879170"></a>A.1 An Intratextual Reading ====
 
 As in the previous analyses, the proposed theory based on embedded communicative schemes provides a way of establishing the addressers of various portions of the poem. The title defines the Speaker, who is the (an) addresser of the whole poem, with two exceptions: the title and the subtitle. The addresser of these portions, as I have suggested earlier, cannot be the Speaker or the Narrator: it is either the Author or the Inscriber; in either case, they provide intratextual evidence for the existence of communicative layers above that of the Speaker. Most probably, the form of the poem, blank verse, also signals that there is an entity, and addresser beyond the Speaker. The sophisticated, artful format of the Speaker&#8217;s utterance, contradicting the sincerity and incidentality signalled by its contents, renders, in my view, an interpretation regarding the Speaker as an ultimate and therefore real-life, extratextual addresser impossible. 
 

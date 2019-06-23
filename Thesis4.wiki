@@ -4,13 +4,23 @@ The Tomb of the Author in Robert Browning&#8217;s Dramatic Monologues by El&#337
 
 [[Thesis3|Previous section]]
 
-#### <a name="Toc148879157"></a>A.2 Extratextual Reading 
+====<a name="Toc148879157"></a>A.2 Extratextual Reading ====
 
 I shall continue my reading with considering historical and literary sources to Browning&#8217;s poem. <i>My Last Duchess,</i> it appears, relies less directly on one or a few sources like <i>Andrea del Sarto</i> does on Vasari&#8217;s text and other biographies of the painter. It might be for this reason that critics list a number of works that might have influenced Browning, even if the parallel that can be established between the texts spans a few lines only. 
 
 Lou Thompson calls attention to the fact that lines 21&#8211;24 of <i>My Last Duchess</i> bear a resemblance to lines 873&#8211;75 of Chaucer&#8217;s <i>Book of the Duchess</i> (23). In both excerpts the speakers describe wives passed away (in Chaucer&#8217;s case, Blanche of Lancaster, former wife to John of Gaunt); both excerpts deal with the gladness and the looks of the woman, and even the word &#8216;glad&#8217; appears in both excerpts in a line-final position. The descriptions, however, are diametrically opposed as Chaucer&#8217;s poem praises the wife: 
 
-> for were she never so glad,<br>Hyr lokynge was not foly sprad,<br>Ne wildely, thogh that she pleyde. (qtd. in Thompson 24)
+<blockquote>
+for were she never so glad,
+</blockquote>
+
+<blockquote>
+Hyr lokynge was not foly sprad,
+</blockquote>
+
+<blockquote>
+Ne wildely, thogh that she pleyde. (qtd. in Thompson 24)
+</blockquote>
 
 Browning&#8217;s Duke does the exact opposite: &#8220;She had / A heart [&#8230;] too soon made glad, / [&#8230;] she liked whate&#8217;er / She looked on, and her looks went everywhere&#8221; (ll. 21&#8211;24). 
 
@@ -26,21 +36,25 @@ Neither Dupras, nor Lancashire, however, refer to a painting or other representa
 
 In my reading, while the Author may be seen as sufficiently dead in <i>My Last Duchess,</i> which conclusion is supported by the theoretical consideration regarding its theme and metathesis, certain points could be found in the text where the Author might be perceived as surviving. Let me now consider other interpretations to see whether the Author is indeed seen as still present to a certain extent, and in order to test whether this presence is centred around the points I have collected. 
 
-### <a name="Toc148879158"></a>B. Reading Reading 
+===<a name="Toc148879158"></a>B. Reading Reading ===
 
-#### <a name="Toc148879159"></a>B.1 <i>My Last Duchess</i> and Browning&#8217;s Audience 
+====<a name="Toc148879159"></a>B.1 <i>My Last Duchess</i> and Browning&#8217;s Audience ====
 
 Litzinger and Smalley reprint a number of reviews of <i>My Last Duchess.</i> As the following overview of the more detailed ones shows, while many of these responses deal with the problem how the utterance of the Duke could have taken place, they are often contradictory, and sometimes diametrically opposed to each other. 
 
 It is of the improbability of the Duke&#8217;s utterance that William Stigand complains about. In a review of Browning&#8217;s career, he writes: 
 
-> [S]o artificial a production, where the whole of the speaker&#8217;s life or character is to be derived from his own words, must always retain something of an air of improbability. [&#8230;] [I]n the piece called &#8216;My Last Duchess&#8217;, it is very unnatural that the Duke should betray himself so entirely to the envoy who comes to negotiate a new marriage as to let him have the same opportunity of knowing as we have ourselves that his cold austerity and pride had been the death of his late wife. (253)
+<blockquote>
+[S]o artificial a production, where the whole of the speaker&#8217;s life or character is to be derived from his own words, must always retain something of an air of improbability. [&#8230;] [I]n the piece called &#8216;My Last Duchess&#8217;, it is very unnatural that the Duke should betray himself so entirely to the envoy who comes to negotiate a new marriage as to let him have the same opportunity of knowing as we have ourselves that his cold austerity and pride had been the death of his late wife. (253)
+</blockquote>
 
 While he does not explain what feature of the poem made him feel the narrated story improbable, it can be assumed that if one interprets a work in a way that it lacks the probability necessary to create and sustain a layer in which and against which characters can be satisfactorily explained, then this fault, and even the message itself, is attributed to the extratextual Author&#8212;simply because in an interpretation which finds a &#8216;story&#8217; improbable, most probably, no characters are &#8216;real&#8217; enough to be considered as addressers of the message. 
 
 The unsigned review &#8220;Mr. Browning and the <i>Edinburgh Review&#8221;</i> was written to refute Stigand&#8217;s article: 
 
-> Thus, in the Last Duchess [&#8230;] Mr. Browning&#8217;s main aim or idea was to set forth an historical fact, the security of insolence and lust reached by one of the Italian tyrants of the Sforza breed. That the Duke should speak in accordance with such a nature is precisely what the <i>Reviewer</i> picks out as &#8216;very unnatural&#8217;. (264)
+<blockquote>
+Thus, in the Last Duchess [&#8230;] Mr. Browning&#8217;s main aim or idea was to set forth an historical fact, the security of insolence and lust reached by one of the Italian tyrants of the Sforza breed. That the Duke should speak in accordance with such a nature is precisely what the <i>Reviewer</i> picks out as &#8216;very unnatural&#8217;. (264)
+</blockquote>
 
 While this argument can be seen as supporting the idea that the Duke&#8217;s speech is probable enough, and that, therefore,&#8212;continuing my previous argument&#8212;the character of the Duke is strong enough to overshadow the Author as addresser, this article does recur to an explanation of Authorial intention, whereas for the mere assertion that the Duke&#8217;s speech is natural, citing Authorial intention would not have been necessary. In my view, this is because the monologue is felt to be unnatural even by this reviewer, but it is attempted to determine the probability of such an utterance in the historical context the poem sets it in. 
 
@@ -48,13 +62,15 @@ It can be seen that the improbability I established in my reading based on the o
 
 A third review from Browning&#8217;s lifetime can also be argued to deal with the same problems from the point of view of the questionable consciousness of the utterance. Richard Henry Stoddard suggests that 
 
-> He [Browning] excels Shakespeare, I think, in the art&#8212;if it be art&#8212;with which he makes his characters betray what they really are. They may deceive themselves, but they cannot deceive us. &#8216;My Last Duchess&#8217; is a fine instance of this art [&#8230;]. (372)
+<blockquote>
+He [Browning] excels Shakespeare, I think, in the art&#8212;if it be art&#8212;with which he makes his characters betray what they really are. They may deceive themselves, but they cannot deceive us. &#8216;My Last Duchess&#8217; is a fine instance of this art [&#8230;]. (372)
+</blockquote>
 
 It is worth pointing out that reading the Duke&#8217;s utterance as an unconscious betrayal of himself is in opposition with the previous reading which considers it in accordance with the Duke&#8217;s &#8220;security of insolence and lust&#8221;&#8212;which social security, I think, would have been rather consciously felt and used by the Duke. 
 
 The three controversial readings of <i>My Last Duchess</i> quoted above (out of the four references to this poem in Litzinger and Smalley) show that while the Speaker is attempted to be analysed separately from the Author, and, in accordance with what I have suggested, no direct recurring to the Author or to his biography can be found during the poem&#8217;s interpretation, the Author is still sought when the readers are faced with the problem of the probability of the Speaker&#8217;s utterance. 
 
-#### <a name="Toc148879160"></a>B.2 Readings Since 
+====<a name="Toc148879160"></a>B.2 Readings Since ====
 
 The debate about the probability of the Duke&#8217;s speech, about the conscious nature of it and, in a wider sense, about whether the Author or the Speaker controls the poem appears to have continued since the reactions quoted above. 
 
@@ -64,7 +80,9 @@ Langbaum and Dupras also appear to hold different views on the identity of the e
 
 It is worth pointing out that if the improbability of the speech of the Duke can be linked to Langbaum&#8217;s idea that motives for speaking in a dramatic monologue are never adequate, then another of Langbaum&#8217;s remarks on <i>My Last Duchess</i> can be seen as explaining from another point of view why readers recur to extratextual sources; in the cases quoted from Browning&#8217;s lifetime, to the Author himself: 
 
-> In <i>My Last Duchess,</i> it is because the duke&#8217;s motive for telling the story is inadequate, and because the situation is never resolved in that the utterance is not quite directed to the auditor and does not accomplish anything, that <i>we look for a resolution in the duke&#8217;s life outside the poem.</i> (201, emphasis added)
+<blockquote>
+In <i>My Last Duchess,</i> it is because the duke&#8217;s motive for telling the story is inadequate, and because the situation is never resolved in that the utterance is not quite directed to the auditor and does not accomplish anything, that <i>we look for a resolution in the duke&#8217;s life outside the poem.</i> (201, emphasis added)
+</blockquote>
 
 Here Langbaum talks of the duke&#8217;s life as reaching beyond the frames of the poem, but this argument can be easily linked to the phenomena discussed above. 
 
@@ -74,7 +92,7 @@ Setting the question of consciousness aside, let me add that the above described
 
 The probability, consciousness and reliability of the Speaker&#8217;s speech in <i>My Last Duchess</i> can all be seen as interpreted in opposing ways by different readers. In my view, these differences are the results of the different perceptions about the embedded addressers of the poem&#8212;in the end, of the different perceptions about whether an extratextual authority, the Author can be perceived behind the whole or behind specific parts of the monologue. 
 
-### <a name="Toc148879161"></a>C. Conclusion 
+===<a name="Toc148879161"></a>C. Conclusion ===
 
 It can be seen that my reading predicted quite successfully whether and at what points the Author is looked for by other readings of <i>My Last Duchess.</i> Especially the points of the structural set-up of the poem and the questionable probability of the Duke&#8217;s speech appear to have surfaced in most of the readings. On the general level, however, as the investigation of metathesis suggested, the Author can be regarded to be sufficiently absent from the poem (unlike, for example, in <i>&#8220;Childe Roland,&#8221;</i> in which poem a general presence can be perceived); indeed, the poem appears to have been read in almost every possible ways except what a general Authorial presence would have suggested: as a direct or allegorical statement. Moreover, the poem also appears to conform to the description of the internal structure of dramatic monologues I have suggested. 
 
@@ -82,13 +100,13 @@ The Author in <i>My Last Duchess,</i> therefore, can hardly be regarded absolute
 
 The Author has a continued existence here not in the way Potter means, as Browning is unlikely to participate in on-line chat, and not necessarily in the way Barthes sees it, in a way which closes and narrows the potential of a text. Instead, the Author seems to be referred to as a complex of the generator and a generated Author, as an addresser entity linked to the extratextual Author. In this sense, traces are left behind of the Author even after its death and after its loss via metathesis: the earthly remains of an entity buried in the text of the poem. 
 
-## <a name="Toc148879162"></a>3.4 <i>The Bishop Orders His Tomb at Saint Praxed&#8217;s Church</i> 
+==<a name="Toc148879162"></a>3.4 <i>The Bishop Orders His Tomb at Saint Praxed&#8217;s Church</i> ==
 
 <i>The Bishop Orders His Tomb</i> was published in <i>Dramatic Romances and Lyrics</i> in 1845 under the title <i>The Tomb at St. Praxed&#8217;s.</i> It was retitled in 1849 (Cervo 204). It is supposedly spoken by a dying Bishop who describes in detail a sepulchre to be built for him, and offers riches to his Auditors so that they should follow his instructions. 
 
-### <a name="Toc148879163"></a>A. Reading 
+===<a name="Toc148879163"></a>A. Reading ===
 
-#### <a name="Toc148879164"></a>A.1 Reading the Text 
+====<a name="Toc148879164"></a>A.1 Reading the Text ====
 
 As in many other dramatic monologues, in this poem, the title and the subtitle provide a refuge for the Author. While nothing in the title and the subtitle goes against an interpretation regarding the Speaker as their addresser, in my view, the somewhat ironic wording of the title suggests that it originates from the Author, or another entity outside the communicative scheme of the Speaker. 
 
@@ -96,7 +114,9 @@ As the two direct quotations (&#8220;Do I live, am I dead?&#8221; in lines 13 an
 
 The first line of the poem, unlike other Biblical allusions (see lines 51 and 101) is not integrated into the monologue; the Speaker addresses the Auditors only in the second line: 
 
-> Vanity, saith the preacher, vanity!<br>Draw round my bed: is Anselm keeping back? (ll. 1&#8211;2) 
+<blockquote>
+Vanity, saith the preacher, vanity!
+</blockquote><br>Draw round my bed: is Anselm keeping back? (ll. 1&#8211;2) 
 
 The first line echoes Ecclesiastes 1:2, and appears to pass judgment on the Bishop&#8217;s goal to get a more magnificent tomb than that of his predecessor. As the lines do not cohere, in my reading, the addresser of the first line is more the Author than the Speaker&#8212;at this point, therefore, my reading suggests a perceivable authorial presence. 
 
@@ -106,7 +126,9 @@ Based on this observation, their distribution might be deduced from a psychologi
 
 Body parts, which also appear to be important in this poem, although to a lesser degree than in, for example, <i>Andrea del Sarto,</i> may also hint an unfavourable judgment on the Bishop. In the monologue, only his extremities are referred to, and of the four references, three are to the lower ones. The Speaker arranges his body and bedclothes to create the stone effigy that&#8212;he appears to fear&#8212;will never be realised: 
 
-> I fold my <i>arms</i> as if they clasped a crook,<br>And stretch my <i>feet</i> forth straight as stone can point,<br>And let the bedclothes, for a mortcloth, drop<br>Into great laps and folds of sculptor&#8217;s-work<br>(ll. 87&#8211;90, emphasis added) 
+<blockquote>
+I fold my <i>arms</i> as if they clasped a crook,
+</blockquote><br>And stretch my <i>feet</i> forth straight as stone can point,<br>And let the bedclothes, for a mortcloth, drop<br>Into great laps and folds of sculptor&#8217;s-work<br>(ll. 87&#8211;90, emphasis added) 
 
 He also describes the tomb to be built in relation to his legs: &#8220;The odd one [of the nine columns] at my <i>feet</i> where Anselm stands&#8221; (l. 28, emphasis added); &#8220;So, let the blue lump poise between my <i>knees&#8221;</i> (l. 47, emphasis added). In my reading, the references to the (lower) extremities evoke a sense of materiality. The Bishop&#8217;s torso, heart or head&#8212;parts, in my view, more associated with the &#8216;divine spark,&#8217; the soul&#8212;are not described and are never referred to. Moreover, the last two references (lines 28 and 47), the first of which associates the son with a column placed at the legs, the second of which refers to a bulge at the same place, may even be read as phallic allusions, further supporting a sense of earthliness. 
 

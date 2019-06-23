@@ -21,25 +21,31 @@ Finally, let me consider another extratextual source of <i>&#8220;Childe Roland&
 
 I do not think, however, that these literary parallels (like the intertextual connections of <i>My Last Duchess,</i> for example) enhance the presence of the Author, especially as the parallel is stated in the subtitle. A strong Authorial presence&#8212;either felt or even created by the Reader&#8212;, because of the varying degree of metathesis, still characterizes the poem. 
 
-### <a name="Toc148879179"></a>B. Reading Reading 
+===<a name="Toc148879179"></a>B. Reading Reading ===
 
-#### <a name="Toc148879180"></a>B.1 Assessments of the Contemporary Audience 
+====<a name="Toc148879180"></a>B.1 Assessments of the Contemporary Audience ====
 
 This Authorial presence, it seems, can be traced in contemporary reactions. The two reviews of <i>&#8220;Childe Roland to the</i> <i>Dark Tower Came&#8221;</i> cited here assess the literary value of the poem in opposite ways. G. Brimley and T. C. C. (whom has not been identified) think it an uninterpretable allegory: 
 
-> The poem consists of thirty-four stanzas of six lines each, and is, we suppose, allegorical; but from beginning to end we can discover no hint as to what the allegory means [&#8230;] This seems to us very much like making a fool of the public [&#8230;] (169&#8211;170)
+<blockquote>
+The poem consists of thirty-four stanzas of six lines each, and is, we suppose, allegorical; but from beginning to end we can discover no hint as to what the allegory means [&#8230;] This seems to us very much like making a fool of the public [&#8230;] (169&#8211;170)
+</blockquote>
 
 While there is no direct reference to the Author (apart from the fact that &#8220;fooling the public&#8221; is most probably attributed to him), reading <i>&#8220;Childe Roland&#8221;</i> as an allegory agrees with my reading and my assessment of the effect of its varying degree of metathesis. In this sense, supposing that <i>&#8220;Childe Roland&#8221;</i> is an allegory is to seek for clues for interpretation outside the poem, in the realm of the Author (as happens in, to a lesser degree, in <i>My Last Duchess</i>). David Masson, while holds <i>&#8220;Childe Roland&#8221;</i> a valuable piece, can find no meaning, either. His reference to the Author is more direct, and is emphasized by his italics: 
 
-> [T]his poem deserves all in all to be regarded as the greatest thing in the volumes. The notion of the poem [&#8230;] is that of expanding one of those snatches of old ballad and allusion which have such a mystic effect in Shakespeare. [&#8230;] Mr. Browning offers us <i>his</i> imaginative rendering of these gloomy hieroglyphic words. [&#8230;] How it holds the imagination, and is felt to be coherent and significant in meaning, though no one will venture to explain what the meaning is! (181)
+<blockquote>
+[T]his poem deserves all in all to be regarded as the greatest thing in the volumes. The notion of the poem [&#8230;] is that of expanding one of those snatches of old ballad and allusion which have such a mystic effect in Shakespeare. [&#8230;] Mr. Browning offers us <i>his</i> imaginative rendering of these gloomy hieroglyphic words. [&#8230;] How it holds the imagination, and is felt to be coherent and significant in meaning, though no one will venture to explain what the meaning is! (181)
+</blockquote>
 
 While in these readings a certain recurrence to the Author can be seen, it is in later analyses that the Speaker in <i>&#8220;Childe Roland&#8221;</i> is considered to be extremely close to the Author; even to the degree of regarding the poem as an allegory of Browning&#8217;s quest for literary power. 
 
-#### <a name="Toc148879181"></a>B.2 Later Readings 
+====<a name="Toc148879181"></a>B.2 Later Readings ====
 
 It is Mike Tierce who sets out to analyse <i>&#8220;Childe Roland&#8221;</i> on the basis that 
 
-> One of the accepted allegorical readings of Robert Browning&#8217;s &#8220;Childe Roland to the Dark Tower Came&#8221; is that the ominous landscape is the outward manifestation of Browning&#8217;s recognition of his own poetic failure. From this point of view, Roland&#8217;s quest becomes an attempt to reestablish Browning&#8217;s own, seemingly inadequate, artistic powers. (10)
+<blockquote>
+One of the accepted allegorical readings of Robert Browning&#8217;s &#8220;Childe Roland to the Dark Tower Came&#8221; is that the ominous landscape is the outward manifestation of Browning&#8217;s recognition of his own poetic failure. From this point of view, Roland&#8217;s quest becomes an attempt to reestablish Browning&#8217;s own, seemingly inadequate, artistic powers. (10)
+</blockquote>
 
 While this reading agrees mine in paralleling elements in the poem to Browning&#8217;s literary career, there are several differences. First of all, my reading does not allow to regard the whole poem as a consistent allegory; only specific portions could be interpreted as such. And second, I paralleled Browning&#8217;s career to the Speaker&#8217;s contemplations, not a supposed attempt on the Author&#8217;s part to regain literary power. 
 
@@ -49,7 +55,7 @@ Tierce&#8217;s reading is important in the view of my argument as it provides an
 
 Shapiro, on the other hand, appears to provide a counterexample, as he strictly maintains that the Speaker is a character independent of the Author. In his paper analysing parallels between <i>&#8220;Childe Roland&#8221;</i> and <i>King Lear,</i> he suggests the following about Authorial intention: &#8220;Browning means to reveal in &#8216;&raquo;Childe Roland&laquo;&#8217; a certain type of human being and to determine what sort of mind sees things as the speaker in this poem&#8221; (91). As this sentence, and the focus on Shakespeare&#8217;s play show, however, Saphiro also seeks &#8220;meaning&#8221; outside Browning&#8217;s poem&#8212;in this respect, he appears to follow Mike Tierce. 
 
-### <a name="Toc148879182"></a>C. Conclusion 
+===<a name="Toc148879182"></a>C. Conclusion ===
 
 A rather strong and varied Authorial presence appears to characterise <i>&#8220;Childe Roland,&#8221;</i> which poem, in this respect, differs from those analysed so far. As in <i>Andrea del Sarto,</i> the constructed Author could be linked to the extratextual one, although these links were rather vague. Authorial presence as signalled by the characteristics of the poem determined using the suggestions of the representational framework apparently has surfaced in other readings. In my view, it is the exceptional amount of features in the text that narrows the metathesis and draws the Authorial entity (or entities) closer to the Speaker that welcomes an allegorical reading, searching, now almost exclusively, for meaning in an extratextual realm. 
 
@@ -57,13 +63,13 @@ The poem is also unlike the previously investigated ones that it included no Aud
 
 <i>&#8220;Childe Roland,&#8221;</i> in my view, is an example for a poem which can hardly be, and, based on the cited readings, it seems, is not read without the creation of an Author, whether knowledge about the biographical Author is used in the construction or not. If this suggestion is not too far-fetched, then it problematizes, to a certain extent, the requirements of the methodological death of the Author and renders other arguments calling for the eradication of all Authorial entities fallacious. However, I think that the generation of an Author (whether it is held to be equivalent to the biographical Author or not), if done while upholding the separation of addressers and limiting its control to an addresser entity, does not close the potential and the polysemy of the text read. Thus, in this sense, the critical methods criticised by, among others, Barthes and Eliot can, theoretically, still be avoided. 
 
-## <a name="Toc148879183"></a>3.7 <i>Caliban upon Setebos</i> 
+==<a name="Toc148879183"></a>3.7 <i>Caliban upon Setebos</i> ==
 
 <i>Caliban upon Setebos: Or Natural Theology in the Island</i> was composed around 1860 (Abrams et al. 2:1409) and was published in <i>Dramatis Personae</i> in 1864. Strictly speaking, it is a contemplation on the ways of the god of Caliban&#8217;s mother, but the poem can also be (and is) read as a contribution to the contemporary debate on the role of religion in society. 
 
-### <a name="Toc148879184"></a>A. Reading 
+===<a name="Toc148879184"></a>A. Reading ===
 
-#### <a name="Toc148879185"></a>A.1 The Text 
+====<a name="Toc148879185"></a>A.1 The Text ====
 
 The title of the poem defines its Speaker and the subject of Caliban&#8217;s monologue. As in the case of <i>My Last Duchess,</i> because of the continuous presence of Setebos and because he appears to be mostly described by Caliban, the question again arises whether Speaker is the imaged of the poem, as I generally supposed, or Setebos. Let me return to this problem later. 
 

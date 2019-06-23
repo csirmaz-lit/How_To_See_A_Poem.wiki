@@ -2,78 +2,77 @@
 
 El&#337;d P&aacute;l Csirmaz<br>MA Thesis (for MA in English Language and Literature)<br>E&ouml;tv&ouml;s Lor&aacute;nd University (ELTE), Budapest, Hungary, 2006<br>Supervisor: P&eacute;ter D&aacute;vidh&aacute;zi, Habil. Docent, DSc.
 
-# Abstract 
+=Abstract =
 
 Even after the death of the Author, its remains, its tomb appears to mark a text it created. Various readings and my analyses of Robert Browning&#8217;s six dramatic monologues, <i>My Last Duchess, The Bishop Orders His Tomb at Saint Praxed&#8217;s Church, Andrea del Sarto, &#8220;Childe Roland to the Dark Tower Came,&#8221; Caliban upon Setebos</i> and <i>Rabbi Ben Ezra,</i> suggest that it is not only possible to trace Authorial presence in dramatic monologues, where the Author is generally supposed to be hidden behind a mask, but often it even appears to be inevitable to consider an Authorial entity. This, while problematizes traditional anti-authorial arguments, does not entail the dreaded consequences of introducing an Author, as various functions of the Author and various Author-related entities are considered in isolation. This way, the domain of metanarrative-like Authorial control can be limited and the Author is turned from a threat into a useful tool in analyses. 
 
 My readings are done with the help of notions and suggestions derived from two frameworks I introduce in the course of the argument. They not only help in tracing and investigating the Author and related entities, like the Inscriber or the Speaker, but they also provide an alternative description of the genre of the dramatic monologue. 
 
-# <a name="contents"></a>Contents 
+=<a name="contents"></a>Contents =
 
 * [[Thesis0#Toc148879136|1 Introduction]]
 * [[Thesis0#Toc148879137|2 The Theory of the Author]]
-  * [[Thesis0#Toc148879138|2.1 A History of the Death of the Author]]
-  * [[Thesis0#Toc148879139|2.2 From the Methodological to the Ontological and Back: The Functions of the Author and its Death]]
-    * [[Thesis0#Toc148879140|A. The Extratextual Author]]
-    * [[Thesis0#Toc148879141|B. The Death of the Author as a Technique of Writing]]
-    * [[Thesis1#Toc148879142|C. The Methodological Death of the Author]]
-    * [[Thesis1#Toc148879143|D. The Transcendental Author]]
-  * [[Thesis1#Toc148879144|2.3 A History of Separation]]
-  * [[Thesis1#Toc148879145|2.4 A Theory of Embedded Communicative Schemes]]
-  * [[Thesis2#Toc148879146|2.5 A Representational Framework]]
-  * [[Thesis2#Toc148879147|2.6 Conclusion]]
+** [[Thesis0#Toc148879138|2.1 A History of the Death of the Author]]
+** [[Thesis0#Toc148879139|2.2 From the Methodological to the Ontological and Back: The Functions of the Author and its Death]]
+*** [[Thesis0#Toc148879140|A. The Extratextual Author]]
+*** [[Thesis0#Toc148879141|B. The Death of the Author as a Technique of Writing]]
+*** [[Thesis1#Toc148879142|C. The Methodological Death of the Author]]
+*** [[Thesis1#Toc148879143|D. The Transcendental Author]]
+** [[Thesis1#Toc148879144|2.3 A History of Separation]]
+** [[Thesis1#Toc148879145|2.4 A Theory of Embedded Communicative Schemes<a href]]
+** [[Thesis2#Toc148879146|2.5 A Representational Framework]]
+** [[Thesis2#Toc148879147|2.6 Conclusion]]
 * [[Thesis2#Toc148879148|3 The Practice of the Dramatic Monologue]]
-  * [[Thesis2#Toc148879149|3.1 The Dramatic Monologue]]
-    * [[Thesis2#Toc148879150|A. Defining the Dramatic Monologue]]
-    * [[Thesis3#Toc148879151|B. The Paradoxes of Robert Langbaum]]
-    * [[Thesis3#Toc148879152|C. The Reception of the Dramatic Monologue]]
-  * [[Thesis3#Toc148879153|3.2 The Selection of Poems]]
-  * [[Thesis3#Toc148879154|3.3 <i>My Last Duchess</i>]]
-    * [[Thesis3#Toc148879155|A. Reading]]
-      * [[Thesis3#Toc148879156|A.1 Intratextual Reading]]
-      * [[Thesis4#Toc148879157|A.2 Extratextual Reading]]
-    * [[Thesis4#Toc148879158|B. Reading Reading]]
-      * [[Thesis4#Toc148879159|B.1 <i>My Last Duchess</i> and Browning&#8217;s Audience]]
-      * [[Thesis4#Toc148879160|B.2 Readings Since]]
-    * [[Thesis4#Toc148879161|C. Conclusion]]
-  * [[Thesis4#Toc148879162|3.4 <i>The Bishop Orders His Tomb at Saint Praxed&#8217;s Church</i>]]
-    * [[Thesis4#Toc148879163|A. Reading]]
-      * [[Thesis4#Toc148879164|A.1 Reading the Text]]
-      * [[Thesis5#Toc148879165|A.2 Reading Outside the Text]]
-    * [[Thesis5#Toc148879166|B. Reading Reading]]
-    * [[Thesis5#Toc148879167|C. Conclusion]]
-  * [[Thesis5#Toc148879168|3.5 <i>Andrea del Sarto</i>]]
-    * [[Thesis5#Toc148879169|A. Reading]]
-      * [[Thesis5#Toc148879170|A.1 An Intratextual Reading]]
-      * [[Thesis6#Toc148879171|A.2 An Extratextual Reading]]
-      * [[Thesis6#Toc148879172|A.3 Conclusion]]
-    * [[Thesis6#Toc148879173|B. Reading Reading]]
-      * [[Thesis6#Toc148879174|B.1 Reception in Browning&#8217;s Time]]
-      * [[Thesis6#Toc148879175|B.2 Reading Readings of Later Days]]
-    * [[Thesis6#Toc148879176|C. Conclusion]]
-  * [[Thesis6#Toc148879177|3.6 <i>&#8220;Childe Roland to the Dark Tower Came&#8221;</i>]]
-    * [[Thesis6#Toc148879178|A. Reading]]
-    * [[Thesis7#Toc148879179|B. Reading Reading]]
-      * [[Thesis7#Toc148879180|B.1 Assessments of the Contemporary Audience]]
-      * [[Thesis7#Toc148879181|B.2 Later Readings]]
-    * [[Thesis7#Toc148879182|C. Conclusion]]
-  * [[Thesis7#Toc148879183|3.7 <i>Caliban upon Setebos</i>]]
-    * [[Thesis7#Toc148879184|A. Reading]]
-      * [[Thesis7#Toc148879185|A.1 The Text]]
-      * [[Thesis8#Toc148879186|A.2 Shakespeare&#8217;s Caliban]]
-    * [[Thesis8#Toc148879187|B. Reading Reading]]
-    * [[Thesis8#Toc148879188|C. Conclusion]]
-  * [[Thesis8#Toc148879189|3.8 <i>Rabbi Ben Ezra</i>]]
-    * [[Thesis8#Toc148879190|A. Reading]]
-    * [[Thesis9#Toc148879191|B. Reading Reading]]
-    * [[Thesis9#Toc148879192|C. Conclusion]]
+** [[Thesis2#Toc148879149|3.1 The Dramatic Monologue]]
+*** [[Thesis2#Toc148879150|A. Defining the Dramatic Monologue]]
+*** [[Thesis3#Toc148879151|B. The Paradoxes of Robert Langbaum]]
+*** [[Thesis3#Toc148879152|C. The Reception of the Dramatic Monologue]]
+** [[Thesis3#Toc148879153|3.2 The Selection of Poems]]
+** [[Thesis3#Toc148879154|3.3 <i>My Last Duchess</i>]]
+*** [[Thesis3#Toc148879155|A. Reading]]
+**** [[Thesis3#Toc148879156|A.1 Intratextual Reading]]
+**** [[Thesis4#Toc148879157|A.2 Extratextual Reading]]
+*** [[Thesis4#Toc148879158|B. Reading Reading]]
+**** [[Thesis4#Toc148879159|B.1 <i>My Last Duchess</i> and Browning&#8217;s Audience]]
+**** [[Thesis4#Toc148879160|B.2 Readings Since]]
+*** [[Thesis4#Toc148879161|C. Conclusion]]
+** [[Thesis4#Toc148879162|3.4 <i>The Bishop Orders His Tomb at Saint Praxed&#8217;s Church</i>]]
+*** [[Thesis4#Toc148879163|A. Reading]]
+**** [[Thesis4#Toc148879164|A.1 Reading the Text]]
+**** [[Thesis5#Toc148879165|A.2 Reading Outside the Text]]
+*** [[Thesis5#Toc148879166|B. Reading Reading]]
+*** [[Thesis5#Toc148879167|C. Conclusion]]
+** [[Thesis5#Toc148879168|3.5 <i>Andrea del Sarto</i>]]
+*** [[Thesis5#Toc148879169|A. Reading]]
+**** [[Thesis5#Toc148879170|A.1 An Intratextual Reading]]
+**** [[Thesis6#Toc148879171|A.2 An Extratextual Reading]]
+**** [[Thesis6#Toc148879172|A.3 Conclusion]]
+*** [[Thesis6#Toc148879173|B. Reading Reading]]
+**** [[Thesis6#Toc148879174|B.1 Reception in Browning&#8217;s Time]]
+**** [[Thesis6#Toc148879175|B.2 Reading Readings of Later Days]]
+*** [[Thesis6#Toc148879176|C. Conclusion]]
+** [[Thesis6#Toc148879177|3.6 <i>&#8220;Childe Roland to the Dark Tower Came&#8221;</i>]]
+*** [[Thesis6#Toc148879178|A. Reading]]
+*** [[Thesis7#Toc148879179|B. Reading Reading]]
+**** [[Thesis7#Toc148879180|B.1 Assessments of the Contemporary Audience]]
+**** [[Thesis7#Toc148879181|B.2 Later Readings]]
+*** [[Thesis7#Toc148879182|C. Conclusion]]
+** [[Thesis7#Toc148879183|3.7 <i>Caliban upon Setebos</i>]]
+*** [[Thesis7#Toc148879184|A. Reading]]
+**** [[Thesis7#Toc148879185|A.1 The Text]]
+**** [[Thesis8#Toc148879186|A.2 Shakespeare&#8217;s Caliban]]
+*** [[Thesis8#Toc148879187|B. Reading Reading]]
+*** [[Thesis8#Toc148879188|C. Conclusion]]
+** [[Thesis8#Toc148879189|3.8 <i>Rabbi Ben Ezra</i>]]
+*** [[Thesis8#Toc148879190|A. Reading]]
+*** [[Thesis9#Toc148879191|B. Reading Reading]]
+*** [[Thesis9#Toc148879192|C. Conclusion]]
 * [[Thesis9#Toc148879193|4 Conclusion]]
-* [[Thesis9#postscript|Postscript]]
 * [[Thesis9#Toc148879194|5 Works Cited]]
 
 
 
-# <a name="Toc148879136"></a>1 Introduction 
+=<a name="Toc148879136"></a>1 Introduction =
 
 It has been a critical commonplace for a long time to suggest that the Author is dead, that it died a common death with Man, or that it is continually sacrificed in the process of writing. Lately, it has also become common to suggest that despite its discontinued existence, the Author has the capability to return, based on Se&aacute;n Burke&#8217;s treatise, its primary aim being to deconstruct texts announcing its death. 
 
@@ -81,15 +80,17 @@ In this work I undertake the task of investigating to what extent and in what wa
 
 In the first part of the thesis, I provide an overview of anti-authorial arguments and their critiques, and introduce some basic concepts with which the presence and functions of Author-related entities will be examined during my readings. I start the second part with a brief consideration of theories regarding dramatic monologues in general, and continue with the readings of the poems treated separately, one by one. Alongside my investigation of the Author, I also test a closely related suggestion regarding an internal structural characteristic supposedly true of dramatic monologues in general. 
 
-# <a name="Toc148879137"></a>2 The Theory of the Author 
+=<a name="Toc148879137"></a>2 The Theory of the Author =
 
 <i> &#8220;Give every man thy ear, but few thy voice;<br>Take each man&#8217;s censure, but reserve thy judgment.&#8221;<br><s>Shakespeare</s></i> Polonius<br>Poster scribbled over in a classroom of the School of English and American Studies, E&ouml;tv&ouml;s Lor&aacute;nd University  
 
-## <a name="Toc148879138"></a>2.1 A History of the Death of the Author 
+==<a name="Toc148879138"></a>2.1 A History of the Death of the Author ==
 
 In M. H. Abrams&#8217; classification of eras of criticism, found both in <i>The Mirror and the Lamp</i> and in &#8220;Orientation of Critical Theories,&#8221; the Author as the main point of reference seems to have been born at the point of transition from mimetic and pragmatic critical theories to expressive ones: 
 
-> But once the theory emerged that poetry is primarily the expression of feeling and a state of mind [&#8230;] a natural corollary was to approach a poem as a revelation of what Carlyle called the &#8216;individual specialties&#8217; of the author himself. [&#8230;] For good or ill, the widespread use of literature as an index&#8212;as the most reliable index&#8212;to personality was a product of the characteristic aesthetic orientation of the early nineteenth century. (&#8220;Literature as a revelation of personality&#8221; 18&#8211;19)
+<blockquote>
+But once the theory emerged that poetry is primarily the expression of feeling and a state of mind [&#8230;] a natural corollary was to approach a poem as a revelation of what Carlyle called the &#8216;individual specialties&#8217; of the author himself. [&#8230;] For good or ill, the widespread use of literature as an index&#8212;as the most reliable index&#8212;to personality was a product of the characteristic aesthetic orientation of the early nineteenth century. (&#8220;Literature as a revelation of personality&#8221; 18&#8211;19)
+</blockquote>
 
 The death of the Author, according to the lineage presented by Roland Barthes in &#8220;The Death of the Author,&#8221; started with Mallarm&eacute;, continued with Val&eacute;ry, Proust and the Surrealists (168&#8211;169). 
 
@@ -105,19 +106,23 @@ From this brief overview of a criticism of anti-subjectivist and anti-authorial 
 
 Most of the analysed texts, and specifically, Burke&#8217;s arguments, however, appear to say little of texts which do not address the question of the placement of the Author directly, and specifically, of literary texts of that kind, as these texts do not entail the contradiction between their arguments and their situatedness which Burke&#8217;s deconstructions are mostly based on. In order to extract from anti-authorial texts statements, theories or fragments of theories that could be more or less directly used to address the question of the presence of the Author in literary texts, I propose a series of notions of the Author around which theories of its death may be grouped. 
 
-## <a name="Toc148879139"></a>2.2 From the Methodological to the Ontological and Back: The Functions of the Author and its Death 
+==<a name="Toc148879139"></a>2.2 From the Methodological to the Ontological and Back: The Functions of the Author and its Death ==
 
 The fact that the Author and its death can be interpreted and viewed in several, often contradictory, ways is also emphasized by Burke, who distinguishes between two levels: the methodological, in which the death of the Author is an optional basis of critical approaches to literary texts, and the more transcendental notion of the death of the Author as a prerequisite and axiom of all discourse. He attributes many of the inherent contradictions in the analysed texts to the non-segregation of these two meanings: &#8220;Much confusion, in fact, arises from the neglect of this distinction, from confounding the death of the author as a speculative experimental approach to discourse with authorial absence as the truth of writing itself&#8221; (175). Based on the texts he analysed and other treatises on the death of the Author, however, more centres of the various meanings of &#8216;Author&#8217; and the &#8216;death of the Author&#8217; can be established, which could also be called the <i>functions</i> of the Author in (literary) discourse. I have managed to establish the following four categories of &#8216;meanings&#8217;: the extratextual / biographical author, the death of the Author as a technique of writing, the methodological death of the Author, and finally, the transcendental Author. Sometimes these categories are based on oppositions; at other times, they can be seen overlapping. The importance of the proposed separation of the functions of the Author is that later, the investigation of the presence and/or fulfilment of these functions can be narrowed down in my analyses of Browning&#8217;s dramatic monologues. The listing of these functions will also serve as a backbone to my review of texts read by Burke and of other essays on the death of the Author not treated in his book. 
 
-### <a name="Toc148879140"></a>A. The Extratextual Author 
+===<a name="Toc148879140"></a>A. The Extratextual Author ===
 
 I grouped together meanings of the Author under this heading which refer to the material, biographical entity. As such, it is necessarily extratextual and often regarded as existing prior to the text. 
 
 One of the essays in which the usage of the &#8216;Author&#8217; is dominantly in this sense, is Russell A. Potter&#8217;s &#8220;Authorship.&#8221; Dealing with the effects of the dawn of the Internet, the World Wide Web and instant publication on the notion of the Author, he treats copyright, legal and financial issues at length. Citing the New Critics and Foucault, and then arguing against them that &#8220;despite all these multiple notices and certificates of death, however, the &#8216;Author&#8217; has continued a lively postmortem existence&#8221; (148&#8211;149), he writes: 
 
-> As the name of the Critic supplants that of the Author, the weary student may be forgiven for thinking that this brave new critical world bears an uncanny resemblance to the old world of &#8216;Authors&#8217; and their affects that those critics worked so diligently to defuse.
+<blockquote>
+As the name of the Critic supplants that of the Author, the weary student may be forgiven for thinking that this brave new critical world bears an uncanny resemblance to the old world of &#8216;Authors&#8217; and their affects that those critics worked so diligently to defuse.
+</blockquote>
 
-> One of the reasons that this is so, curiously enough, is that the very media which were supposed to disperse and alienate the affective &#8216;aura&#8217; of the author have instead resuscitated the power of authorial presence. We are never so easily persuaded of authors&#8217; dramatis personae as when <i>we see them interviewed on television, banter with them in an on-line chat, or listen while driving to their voice reading from a cassette tape.</i> (149, emphasis added)
+<blockquote>
+One of the reasons that this is so, curiously enough, is that the very media which were supposed to disperse and alienate the affective &#8216;aura&#8217; of the author have instead resuscitated the power of authorial presence. We are never so easily persuaded of authors&#8217; dramatis personae as when <i>we see them interviewed on television, banter with them in an on-line chat, or listen while driving to their voice reading from a cassette tape.</i> (149, emphasis added)
+</blockquote>
 
 This argument against the death of the Author is clearly based upon its biographical function. It is worth noting that the movement of New Criticism argues against recurring to the Author in criticism, that is, on a methodological level (see, for example, Burke 138&#8211;139). The functions of the Author listed by Foucault in &#8220;What is an Author?&#8221; are extremely complex, but, at the first level of approximation, they can be regarded as connecting a transcendental Author to discourses, either unifying texts in oeuvres or unifying writer and narrator. Arguing against these postulates on the basis of a biographical view shows how easily the categories or levels of functions are mixed up, rendering the validity of a whole argument questionable. 
 
@@ -125,7 +130,7 @@ This is not to say that there are no connections or overlaps whatsoever between 
 
 It is because of the strong connections mentioned above that I shall discuss other arguments also making use of the biographical / extratextual function of the author in the following sections, as I think their main focus is on other &#8216;meanings&#8217; of the &#8216;Author.&#8217; However, to illustrate that treating this function is by no means restricted to Potter&#8217;s essay, one could cite <i>The Pleasure of the Text</i> by Barthes: &#8220;As institution, the author is dead: <i>his civic status, his biographical person have disappeared&#8221;</i> (qtd. in Burke 29, emphasis added). Barthes also appears to argue against the biographic view of the Author when he, arguably, separates the pre-textual Author and the Scriptor &#8220;born simultaneously with the text&#8221; (&#8220;The Death of the Author&#8221; 170). 
 
-### <a name="Toc148879141"></a>B. The Death of the Author as a Technique of Writing 
+===<a name="Toc148879141"></a>B. The Death of the Author as a Technique of Writing ===
 
 The earliest proclamations of the death of the Author appear to describe a technique to be followed by writers who wish to produce anything that is worth of interest. T. S. Eliot, in &#8220;Tradition and the Individual Talent,&#8221; does this in two senses: first, by encouraging tradition and a network of literary works (a discourse), in which &#8220;no poet, no artist of any art, has his complete meaning alone&#8221; (72), and in &#8220;what happens is a continual surrender of himself as he is at the moment to something which is more valuable. The progress of an artist is a continual self-sacrifice, a continual extinction of personality&#8221; (73); and second, by suggesting that an artist should separate in herself the sufferer / experiencer entity and the creative one (74&#8211;76). Eliot connects these two theses in his likening the artist to a catalyst, which renders him similar to the passive authors in Foucault&#8217;s <i>epistemi.</i> 
 
@@ -133,9 +138,13 @@ Somewhat later, Mark Schorer sounded similar prescriptive requirements. In &#822
 
 Notably, a similar requirement may be argued to have surfaced much earlier. The famous phrases from Wordsworth&#8217;s &#8220;Preface to <i>Lyrical Ballads, with Pastoral and Other Poems,</i>&#8221; similarly to the above two essays, appear to argue for the careful evaluation of an experience before it is used as material for writing: 
 
-> For all good poetry is the spontaneous overflow of powerful feelings: but though this be true, poems to which any value can be attached, were never produced [&#8230;] but by a man who [&#8230;] had also thought long and deeply. (2:242)
+<blockquote>
+For all good poetry is the spontaneous overflow of powerful feelings: but though this be true, poems to which any value can be attached, were never produced [&#8230;] but by a man who [&#8230;] had also thought long and deeply. (2:242)
+</blockquote>
 
-> It [poetry] takes its origin from emotion recollected in tranquillity (2:250)
+<blockquote>
+It [poetry] takes its origin from emotion recollected in tranquillity (2:250)
+</blockquote>
 
 Both of these excerpts contrast feeling or emotion to a contemplative phase (thinking, recollection) in which it is transformed and made fit for poetry. In this respect, the above definitions of poetry closely echo Schorer&#8217;s notion of <i>technique</i> there applied to prose. Pushing them to the extreme, they again require the sacrifice (death) of the original experiencer before writing begins. 
 

@@ -4,17 +4,41 @@ The Tomb of the Author in Robert Browning&#8217;s Dramatic Monologues by El&#337
 
 [[Thesis7|Previous section]]
 
-#### <a name="Toc148879186"></a>A.2 Shakespeare&#8217;s Caliban 
+====<a name="Toc148879186"></a>A.2 Shakespeare&#8217;s Caliban ====
 
 Interestingly, Shakespeare&#8217;s Caliban mentions Setebos only twice, but it seems that the two references, one at the beginning, the other at the end of the play, span more or less the same change of attitude than the one experienced in Browning&#8217;s poem. The first reference is in act 1, scene 2: 
 
-> CALIBAN. [<i>aside</i>] I must obey&#8212;his art is of such power,<br>It would control my dam&#8217;s god Setebos,<br>and make a vassal of him. (16; ll. 1.2.373&#8211;375)
+<blockquote>
+CALIBAN. [<i>aside</i>] I must obey&#8212;his art is of such power,
+</blockquote>
+
+<blockquote>
+It would control my dam&#8217;s god Setebos,
+</blockquote>
+
+<blockquote>
+and make a vassal of him. (16; ll. 1.2.373&#8211;375)
+</blockquote>
 
 This time Caliban appears to situate Setebos as someone other&#8217;s god, not his&#8212;making himself capable of arguing, debating with him, or even of disregarding him. Yet, at the end, when with Stephano and Trinculo he is driven to Prospero&#8217;s presence, he exclaims: &#8220;O Setebos, these be brave spirits, indeed: / How fine my master is! I am afraid / He will chastise me&#8221; (31; ll. 5.1.263&#8211;265)&#8212;as if he turned to Setebos for protection from Prospero. In Browning&#8217;s poem, similarly, Caliban turns and worships Setebos at the end, faced with danger. 
 
 Caliban&#8217;s search for a god and his mistake in it are also hinted in Shakespeare&#8217;s text; it is likely that these hints formed the basis of the argument of Browning&#8217;s poem. Caliban asks Stephano &#8220;I prithee be my god&#8221; (22; l. 2.2.153)&#8212;at the end, he utters the moral: 
 
-> CALIBAN. [&#8230;] and I&#8217;ll be wise hereafter,<br>And seek for grace. What a thrice-double ass<br>Was I, to take this drunkard for a god!<br>And worship this dull fool! (31; ll. 5.1.297&#8211;300)
+<blockquote>
+CALIBAN. [&#8230;] and I&#8217;ll be wise hereafter,
+</blockquote>
+
+<blockquote>
+And seek for grace. What a thrice-double ass
+</blockquote>
+
+<blockquote>
+Was I, to take this drunkard for a god!
+</blockquote>
+
+<blockquote>
+And worship this dull fool! (31; ll. 5.1.297&#8211;300)
+</blockquote>
 
 These two poles express an interpretation of Browning&#8217;s poem as precise as the motto prefixed to it. The similarities between the poem and the play continue even on the level of words. Many elements of Caliban&#8217;s environment, it seems, were taken from <i>The Tempest,</i> although from the very opposite contexts. &#8220;Honeycomb&#8221; is uttered by Prospero when threatening Caliban in line 1.2.330 (16); it is used in the poem when Caliban makes wine (l. 69). &#8220;Raven&#8221; is used by Caliban in <i>The Tempest</i> when cursing Prospero with his mother&#8217;s curses in line 1.2.323 (16); it appears in the poem as Setebos&#8217; spy (l. 286). &#8220;Crab&#8221; and &#8220;jay,&#8221; used in the poem in Caliban&#8217;s illustrations of his god-like actions (see lines 100 and 118) appear in the play when Caliban promises to lead the drunkards to the riches of the island and make Stephano his god (22; ll. 2.2.173&#8211;175). The element of moon is also of special importance in the play: Stephano constantly addresses Caliban as &#8220;moon-calf&#8221; (21, l. 2.2.111; 22, 2.2.140; 23, 3.2.22&#8211;23), and he claims to have dropped from the moon immediately before Caliban asks him to be his god (22; ll. 2.2.141&#8211;143). Stephano thus echoes Setebos&#8217; placement in the &#8220;cold o&#8217; the moon.&#8221; Equating the moon and Setebos, however, is problematized by Prospero&#8217;s remark, according to which Caliban&#8217;s mother, Sycorax, was &#8220;a witch, and one so strong / That could control the moon&#8221; (31; ll. 5.1.271&#8211;272)&#8212;that is, according to the equation, Sycorax could have controlled Setebos, while the opposite is suggested in Browning&#8217;s poem. While this symbolism could not be carried far, the frequent mentions of the moon in Shakespeare&#8217;s play may well have provided the basis of the astrological start of Caliban&#8217;s monologue. 
 
@@ -22,7 +46,9 @@ Despite these similarities, however, on the level of the narration, numerous dif
 
 The element of violating Miranda in Shakespeare&#8217;s work is not wholly missing from Browning&#8217;s poem, but, in my view, is treated ambiguously. In a lengthy description of Prospero, 19 lines after the last, and 8 lines before the first self-reference by Caliban (both in the third person), one finds line 160, of which let me also quote the surrounding lines: 
 
-> A four-legged serpent he [Prospero] makes cower and couch,<br>Now snarl, now hold its breath and mind his eye,<br><i>And saith she is Miranda and my wife:</i><br>&#8217;Keeps for his Ariel a tall pouch-bill crane<br>He bids go wade for fish and straight disgorge;<br>(ll. 158&#8211;162, emphasis added) 
+<blockquote>
+A four-legged serpent he [Prospero] makes cower and couch,
+</blockquote><br>Now snarl, now hold its breath and mind his eye,<br><i>And saith she is Miranda and my wife:</i><br>&#8217;Keeps for his Ariel a tall pouch-bill crane<br>He bids go wade for fish and straight disgorge;<br>(ll. 158&#8211;162, emphasis added) 
 
 In my reading, &#8220;my&#8221; in line 160, despite the fact related above that Caliban uses the third person to refer to himself in this portion of the poem, does not refer to Prospero. Lacking other alternatives, I am thus forced to read the line in a way that &#8220;my&#8221; refers to Caliban, although the reason why Prospero would declare Miranda to be Caliban&#8217;s wife, and in what sense, remains unclear. Still, it can be suggested that the element of violation does appear in the poem. 
 
@@ -32,37 +58,43 @@ These differences suggest that Browning, unlike in <i>Andrea del Sarto,</i> for 
 
 If the poem is read &#8216;against&#8217; Shakespeare&#8217;s character, then these differences, in my reading, signal an interpretation, a judgment on Caliban&#8217;s theology strongly hinted by the Author. These differences, in other words, may support a feeling of Authorial presence in readers. 
 
-### <a name="Toc148879187"></a>B. Reading Reading 
+===<a name="Toc148879187"></a>B. Reading Reading ===
 
 Reactions to <i>Caliban upon Setebos</i> in Browning&#8217;s lifetime, based on Litzinger and Smalley&#8217;s collection, appear to have been varied. The majority do not fail to perceive references to contemporary theologies&#8212;and, as I have suggested in my reading, they generally attribute it to the Author. 
 
 In an unsigned, untitled review from <i>The Athenaeum</i> one finds: 
 
-> This revelation of what &#8216;Caliban&#8217; &#8216;thinketh&#8217; would have delighted Shakespeare himself, who could have been the first to have acknowledged that it faithfully represented the inner man of his original creation. Only a great dramatic poet could have written this poem. [&#8230;] [T]he reader will hardly fail to make out a good deal of the satire which Caliban&#8217;s theology reflects upon ours. (220)
+<blockquote>
+This revelation of what &#8216;Caliban&#8217; &#8216;thinketh&#8217; would have delighted Shakespeare himself, who could have been the first to have acknowledged that it faithfully represented the inner man of his original creation. Only a great dramatic poet could have written this poem. [&#8230;] [T]he reader will hardly fail to make out a good deal of the satire which Caliban&#8217;s theology reflects upon ours. (220)
+</blockquote>
 
 This reading agrees with mine in putting Caliban in the focus and in attributing the &#8220;revelation,&#8221; and possibly the irony, to the Author. Edward Dowden appears to sound the same suggestions, complementing them with a remark on the love of God: 
 
-> In his &#8216;Caliban upon Setebos&#8217; the poet has, with singular and almost terrible force, represented what must be the natural theology of one who is merely an intellectual animal, devoid of spiritual cravings, sensibilities, and checks. It is these which discover to us not only the power of God but the love of God everywhere around us, and which enable us to perceive that there is a supreme instance or manifestation of God&#8217;s love, which is very Christ. (428)
+<blockquote>
+In his &#8216;Caliban upon Setebos&#8217; the poet has, with singular and almost terrible force, represented what must be the natural theology of one who is merely an intellectual animal, devoid of spiritual cravings, sensibilities, and checks. It is these which discover to us not only the power of God but the love of God everywhere around us, and which enable us to perceive that there is a supreme instance or manifestation of God&#8217;s love, which is very Christ. (428)
+</blockquote>
 
 His reading matches Langbaum&#8217;s suggestion, who argued that dramatic monologues and examples of poetry of experience &#8220;reinvalidate moral judgment&#8221; (4) in Readers. According to Dowden, this effect is achieved by a contrast between Caliban&#8217;s and our theology, by a contrast between Caliban and Author&#8212;as also suggested by Langbaum. It is not sure, however, whether dramatic monologues without such a clear reference to contemporary issues can achieve the same effect. 
 
 Robert Bell&#8217;s remark also refers to Christian love&#8212;but in his case, it is turned against the Author himself: 
 
-> But clever as &#8216;Caliban&#8217; is, it is a mistake. The subject is exceedingly repulsive, and almost unfit for separate artistic treatment. As part of the strange machinery of a play brimful of characters, Caliban is invaluable; and while his character is abundantly conveyed in the strong touches of the great master, he is always kept studiously in the background. More than once Mr. Browning, in his desire to say the best he can of things, has affirmed that mere beauty is something; but what plea can he set up for mere ugliness&#8212;ugliness so extreme as to fill the gazer with instinctive detestation and loathing? [&#8230;] The poem is a mistake; yet we value it highly, as a true index to the character of the poet&#8217;s mind. In the excess of his Christian love and sympathy, we have no doubt that he sees some points of sympathy between himself and the whelp of Sycorax. But his error lies there; though the point of sympathy is discernible, it is swamped in the solitary full-length figure of the monster. In Shakespeare, Caliban is far more <i>likeable</i> than in Mr. Browning&#8217;s poem. (226&#8211;227)
+<blockquote>
+But clever as &#8216;Caliban&#8217; is, it is a mistake. The subject is exceedingly repulsive, and almost unfit for separate artistic treatment. As part of the strange machinery of a play brimful of characters, Caliban is invaluable; and while his character is abundantly conveyed in the strong touches of the great master, he is always kept studiously in the background. More than once Mr. Browning, in his desire to say the best he can of things, has affirmed that mere beauty is something; but what plea can he set up for mere ugliness&#8212;ugliness so extreme as to fill the gazer with instinctive detestation and loathing? [&#8230;] The poem is a mistake; yet we value it highly, as a true index to the character of the poet&#8217;s mind. In the excess of his Christian love and sympathy, we have no doubt that he sees some points of sympathy between himself and the whelp of Sycorax. But his error lies there; though the point of sympathy is discernible, it is swamped in the solitary full-length figure of the monster. In Shakespeare, Caliban is far more <i>likeable</i> than in Mr. Browning&#8217;s poem. (226&#8211;227)
+</blockquote>
 
 In an unfavourable comparison to Shakespeare, Bell reaches the conclusion that Browning must have sympathised with Caliban if he wrote a poem about (on) him. He is apparently reluctant to temporarily accept the point of view of Caliban; and he appears to be unable to read the poem as an index to contemporary thinking. Please note that recurring to the Author when faced with inability to interpret also happened in the case of <i>My Last Duchess,</i> where the Author was cited to point out or to explain away the seeming improbability of the Duke&#8217;s speech. 
 
-### <a name="Toc148879188"></a>C. Conclusion 
+===<a name="Toc148879188"></a>C. Conclusion ===
 
 While in my reading I predicted that <i>Caliban upon Setebos</i> will be read as an allegory, or even as a satire, based on the apparently and exceptionally wide metathesis and the use of intertextuality, Bell&#8217;s review, notably, does not treat is as such. In my view, this might be a consequence of the fact that in this poem, unlike in <i>&#8220;Childe Roland,&#8221;</i> the metathesis is wide throughout; no portions apparently rendered directly from layer III to I can be found in this poem that might trigger such an interpretation more forcibly. 
 
 This fact is also related to my suggestion that Authorial presence in <i>Caliban upon Setebos</i> can be linked less to specific points in the text than to a general interpretation. In this respect, this poem appears to differ slightly from those analysed so far, as it is unlike the other ones in that it has closer ties to contemporary issues. If this is so, then an Author or its hypostasis, the Age (a historical situatedness) is, in my view, irreducible in an analysis of this poem, and even if a reading is attempted without one, an Authorial standpoint, hinting a judgment on Caliban, will remain in the text. 
 
-## <a name="Toc148879189"></a>3.8 <i>Rabbi Ben Ezra</i> 
+==<a name="Toc148879189"></a>3.8 <i>Rabbi Ben Ezra</i> ==
 
 Browning&#8217;s <i>Rabbi Ben Ezra</i> also appeared in <i>Dramatis Personae</i> in 1864, and it was probably composed two years earlier (Abrams et al. 1418). It apparently contains a speech of the 12th-century scholar. 
 
-### <a name="Toc148879190"></a>A. Reading 
+===<a name="Toc148879190"></a>A. Reading ===
 
 The very first thing that presents itself as notable regarding the text of the poem is the lack of a subtitle. In the cases of many other dramatic monologues, the title and the subtitle define the Speaker together, usually from different points of view. In <i>&#8220;Childe Roland to the Dark Tower Came:&#8221; (See Edgar&#8217;s Song in &#8220;Lear&#8221;)</i> and in <i>My Last Duchess: Ferrara</i> the title appears to originate from the Speaker, while the subtitle from the Author, defining the Speaker either in relation to extratextual history or an extratextual literary source. In <i>Caliban upon Setebos: Or Natural Theology in the Island</i> and in <i>Andrea del Sarto: (called &#8220;The Faultless Painter&#8221;)</i> the title defines the Speaker while the subtitle passes judgment over him, either a contemporary one or one more closely related to the Author. Many other dramatic monologues are also furnished with several titles: <i>How They Brought the Good News from</i> <i>Ghent to Aix: (16&#8212;); Bishop Blougram&#8217;s Apology: [A Bishop addresses his Critic]; Saul: [David tells how he loosed Saul from his madness]</i> (Abrams et al. 2:1356, Gollanz 114, 208, respectively), to cite just a few. Even dramatic monologues without subtitles appear to define more than the Speaker: <i>Porphyria&#8217;s Lover</i> defines the Speaker in social relations; <i>A Toccata of Galuppi&#8217;s</i> refers to a piece listened to by the Speaker; <i>Soliloquy of the Spanish Cloister</i> defines at the same time the place and the genre of the ensuing poem (Abrams et al. 2:1349, 1363, 1350, respectively). With <i>Fra Lippo Lippi</i> (Abrams et al. 2:1373) as one of the very few exceptions, it can be suggested that generally, in dramatic monologues, Browning aimed at situating the Speaker in a well-definable context even before the monologue proper begins. This is not the case in <i>Rabbi Ben Ezra.</i> As I shall attempt to show, this non-situatedness is reflected in the poem itself inasmuch as the Speaker, for intratextual reasons, is read to be extremely close to the Author&#8212;in the extreme, the Speaker may even be regarded as a mere mouthpiece of the extratextual Author. 
 
@@ -70,7 +102,9 @@ Despite the fact that many sentences in the poem can be read as addressing someo
 
 The addressee of the first line, &#8220;Grow old along with me!,&#8221; is most probably not God, the addressee of lines 181 and onwards: &#8220;But I need, now as then, / Thee, God, who moldest men&#8221; (ll. 181&#8211;182). To complicate matters further, it is noted in Abrams et al. that the addressee of lines 154&#8211;156 may be Omar Khayy&aacute;m, whose <i>The Rub&aacute;iy&aacute;t</i> was available in English in 1859 (Abrams et al. 2:1417 n. 9): 
 
-> Thou, to whom fools propound<br>&nbsp;&nbsp;&nbsp;When the wine makes its round,<br>&#8220;Since life fleets, all is change; the Past gone, seize today!&#8221;<br>(ll. 154&#8211;156) 
+<blockquote>
+Thou, to whom fools propound
+</blockquote><br>&nbsp;&nbsp;&nbsp;When the wine makes its round,<br>&#8220;Since life fleets, all is change; the Past gone, seize today!&#8221;<br>(ll. 154&#8211;156) 
 
 This abundance of addressees makes it impossible to define an Auditor (either a single person or an audience of a group); indeed, the very lack of one is a prerequisite of the fluctuation experienced in the poem. This fact, paired with the non-situatedness of the Speaker, makes the poem appear as if its Speaker employed the first or the second &#8220;voice of poetry&#8221; in T. S. Eliot&#8217;s sense; a fact that may cause readers not to regard the poem as a dramatic monologue. 
 
@@ -78,7 +112,9 @@ The non-situatedness, in my reading, is further enhanced by the frequent referen
 
 The list of entities so far consisting of an Author and a Speaker closely linked might be lengthened by addressers introduced by direct quotations. While they do appear to introduce further characters, they turn out to support the generality, the non-situatedness of the monologue. The embedded addressers thus introduced, like &#8220;Nature&#8221; in <i>&#8220;Childe Roland,&#8221;</i> are all allegorical: 
 
-> <i>Youth</i> sighed, &#8220;Which rose make ours,<br>Which lily leave and then as best recall?&#8221; (ll. 8&#8211;9, emphasis added)<br>&nbsp;<br>Should not the <i>heart</i> beat once, &#8220;How good to live and learn&#8221;?<br>//<br>&nbsp;&nbsp;&nbsp;Not once beat, &#8220;Praise be Thine! [&#8230;]&#8221;<br>(ll. 54&#8211;55, emphasis added)<br>&nbsp;<br>&nbsp;&nbsp;&nbsp;<i>A whisper from the west</i><br>&nbsp;&nbsp;&nbsp;Shoots&#8212;&#8220;Add this to the rest,<br>Take it and try its worth: here dies another day.&#8221;<br>(ll. 94&#8211;96, emphasis added) 
+<blockquote>
+<i>Youth</i> sighed, &#8220;Which rose make ours,
+</blockquote><br>Which lily leave and then as best recall?&#8221; (ll. 8&#8211;9, emphasis added)<br>&nbsp;<br>Should not the <i>heart</i> beat once, &#8220;How good to live and learn&#8221;?<br>//<br>&nbsp;&nbsp;&nbsp;Not once beat, &#8220;Praise be Thine! [&#8230;]&#8221;<br>(ll. 54&#8211;55, emphasis added)<br>&nbsp;<br>&nbsp;&nbsp;&nbsp;<i>A whisper from the west</i><br>&nbsp;&nbsp;&nbsp;Shoots&#8212;&#8220;Add this to the rest,<br>Take it and try its worth: here dies another day.&#8221;<br>(ll. 94&#8211;96, emphasis added) 
 
 They, like the Speaker, are not rooted in a constructed or reconstructed &#8216;reality&#8217; based on history or literary works, like Fr&agrave; Pandolf in <i>My Last Duchess</i> or Agnolo in <i>Andrea del Sarto</i>&#8212;who, in turn, as I argued, are heavily dependent on the Speaker in each case. Here, this dependency is stated outright as figures like &#8220;youth,&#8221; &#8220;heart&#8221; and &#8220;a whisper&#8221; are, in my reading, immediately interpreted as mouthpieces for arguments set forward by the Speaker. This relation, interestingly, appears to mirror that between the Speaker and the Author. 
 
@@ -88,13 +124,17 @@ Nouns and adjectives used in the poem are all&#8212;with a few exceptions&#8212;
 
 It seems that in <i>Rabbi Ben Ezra,</i> Browning deploys a technique opposite to what the unsigned, untitled review in <i>The Athenaeum</i> appears to prize in his previous poems: 
 
-> The &#8216;Golden&#8217; he thinks has been almost worn out in poetry; it has become so familiar that &#8216;gold&#8217; is no longer a precious metal. He [Browning] thinks it will be good to try &#8216;brass&#8217; for a change; or iron might prove a tonic, and steel give our poetry something of sterner stuff. &#8216;Roses&#8217;, again, have run riot to such an extent, and been used for sole comparison so long, that he thinks it were well if poppies had their turn. (219)
+<blockquote>
+The &#8216;Golden&#8217; he thinks has been almost worn out in poetry; it has become so familiar that &#8216;gold&#8217; is no longer a precious metal. He [Browning] thinks it will be good to try &#8216;brass&#8217; for a change; or iron might prove a tonic, and steel give our poetry something of sterner stuff. &#8216;Roses&#8217;, again, have run riot to such an extent, and been used for sole comparison so long, that he thinks it were well if poppies had their turn. (219)
+</blockquote>
 
 In my reading, with the use of such general elements, the poem&#8217;s structure inevitably lacks a well-defined layer II. In other words, metathesis is either nonexistent, or extremely narrow. 
 
 Still, the conclusion that <i>Rabbi Ben Ezra</i> is (almost) without metathesis is not so straightforward, as there are more metaphors (even symbols) to be found in the poem. These, however, as it turns out, fail to enrich layer II to the extent they do in, for example, <i>&#8220;Childe Roland.&#8221;</i> The figure in line 18 has already been quoted. Interestingly, its very words are repeated in line 28, talking now not of <i>them, the low kinds,</i> but of <i>us:</i> &#8220;A <i>spark</i> disturbs our <i>clod&#8221;</i> (emphasis added). The repetition, in my reading, further diminishes any effect the figure could have. Line 24 could have had the capability to provide a visual parallel to the already stated judgment over the <i>low kinds:</i> &#8220;Irks care the crop-full bird? Frets doubt the maw-crammed beast?&#8221;, were not the general &#8220;bird&#8221; and &#8220;beast&#8221; used here. &#8220;Maw&#8221; is specific enough, but the image thus introduced is not developed further. There are, however, some more successful figures in <i>Rabbi Ben Ezra.</i> Body is described as a &#8220;rose-mesh&#8221; (l. 62); things apparently escaping the attention of the masses are referred to in a double personification as &#8220;all the world&#8217;s coarse thumb / And fingers failed to plumb&#8221; (ll. 139&#8211;140). However, in my reading, these figures are less unexpected than, for example, the sentence of one urging the Grammarian of <i>A Grammarian&#8217;s Funeral</i> to leave books aside: &#8220;&nbsp;&#8216;Time to taste life,&#8217; another would have said, / &#8216;Up with the curtain!&#8217;&nbsp;&#8221; (ll. 55&#8211;56). The element of the curtain is specific enough to trigger, in this context, the image of the half-darkened room, and with it, the smell of age-old books&#8212;or even the start of a / the performance, both in the theatrical sense and in the sense of &#8216;action.&#8217; <i>A Grammarian&#8217;s Funeral,</i> describing a problem (theme) in certain points similar to that of <i>Rabbi Ben Ezra,</i><a href="#ftn14" name="ftnref14"><sup>[14]</sup></a> makes use of elements more concrete, more visualizable. Compare, for example, the list of nouns from the first three stanzas of <i>Rabbi Ben Ezra</i> related above to the nouns of the first eight lines of <i>A Grammarian&#8217;s Funeral:</i> 
 
-> Let us begin and carry up this <i>corpse,</i><br>&nbsp;&nbsp;&nbsp;Singing together.<br>Leave we the common <i>crofts,</i> the vulgar <i>thorpes</i><br>&nbsp;&nbsp;&nbsp;Each in its <i>tether</i><br>Sleeping safe on the <i>bosom</i> of the <i>plain,</i><br>&nbsp;&nbsp;&nbsp;Cared for till <i>cock-crow:</i><br>Look out if yonder be not <i>day</i> again<br>&nbsp;&nbsp;&nbsp;Rimming the <i>rock-row!</i> (1&#8211;8, emphasis added) 
+<blockquote>
+Let us begin and carry up this <i>corpse,</i>
+</blockquote><br>&nbsp;&nbsp;&nbsp;Singing together.<br>Leave we the common <i>crofts,</i> the vulgar <i>thorpes</i><br>&nbsp;&nbsp;&nbsp;Each in its <i>tether</i><br>Sleeping safe on the <i>bosom</i> of the <i>plain,</i><br>&nbsp;&nbsp;&nbsp;Cared for till <i>cock-crow:</i><br>Look out if yonder be not <i>day</i> again<br>&nbsp;&nbsp;&nbsp;Rimming the <i>rock-row!</i> (1&#8211;8, emphasis added) 
 
 All the nouns, with the exception of <i>day,</i> appear to be more concrete, more visualizable than the ones in <i>Rabbi Ben Ezra.</i> If the situatedness of the Speakers of the former poem, as given by its subtitle <i>(Shortly after the Revival of Learning in</i> <i>Europe),</i> is also considered, what can be concluded is that <i>A Grammarian&#8217;s Funeral</i> provides an example for a poem in which a similar theme undergoes a wider metathesis. 
 

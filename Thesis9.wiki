@@ -4,21 +4,23 @@ The Tomb of the Author in Robert Browning&#8217;s Dramatic Monologues by El&#337
 
 [[Thesis8|Previous section]]
 
-### <a name="Toc148879191"></a>B. Reading Reading 
+===<a name="Toc148879191"></a>B. Reading Reading ===
 
 The editors of the <i>Norton Anthology of English Literature</i> also exclude <i>Rabbi Ben Ezra</i> from the genre of the dramatic monologue. &#8220;Browning makes little attempt to present [the Speaker] as a distinct individual or to relate him to the age in which he lived. Unlike the more characteristic monologues, <i>Rabbi Ben Ezra</i> is not dramatic but declamatory&#8221; (Abrams et al. 2:1413 n. 1). Langbaum does the same, but on the basis of a lack of splits he considers so characteristic of dramatic monologues in general: 
 
-> Browning&#8217;s <i>Rabbi Ben Ezra</i> is a dramatic monologue by virtue of its title only; otherwise it is a direct statement of a philosophical idea, because there is no characterization or setting. Because the statement is not conditioned by a speaker and a situation, there is no way of apprehending it other than intellectually; there is no split between its validity as somebody&#8217;s apprehension and its objective validity as an idea. (105&#8211;106)
+<blockquote>
+Browning&#8217;s <i>Rabbi Ben Ezra</i> is a dramatic monologue by virtue of its title only; otherwise it is a direct statement of a philosophical idea, because there is no characterization or setting. Because the statement is not conditioned by a speaker and a situation, there is no way of apprehending it other than intellectually; there is no split between its validity as somebody&#8217;s apprehension and its objective validity as an idea. (105&#8211;106)
+</blockquote>
 
 Langbaum repeats most of this statement word by word on page 140. The use of the adjective &#8220;direct&#8221; may reflect that Langbaum&#8217;s reading agrees mine&#8212;besides considering the poem not a dramatic monologue&#8212;in seeing the Speaker as not far removed from the (reconstructed) Author. 
 
-### <a name="Toc148879192"></a>C. Conclusion 
+===<a name="Toc148879192"></a>C. Conclusion ===
 
 The case of <i>Rabbi Ben Ezra</i> tested, in my view, whether the tools and concepts based on the model of embedded communications and the representational framework used in my analyses are capable of registering a difference between a poem which is held to be a dramatic monologue only apparently and other dramatic monologues. In this respect my reading seems to be successful; it not only pointed out the presence of an Authorial entity, it suggests that the (generated or generator) Author is directly present in the poem. Such a strong presence appears to be unique to this poem of Browning considering his other dramatic monologues I referred to or analysed. 
 
 Let me point out that it is not the fact that in <i>Rabbi Ben Ezra</i> metathesis is not in operation that excludes the poem from the category of dramatic monologues&#8212;it is this fact paired with the suggestion that in dramatic monologues the Speaker occupies the position of the imaged. 
 
-# <a name="Toc148879193"></a>4 Conclusion 
+=<a name="Toc148879193"></a>4 Conclusion =
 
 The readings of the six dramatic monologues of Robert Browning show that it is possible to trace the Author in these texts. In the cases of <i>Andrea del Sarto</i> and <i>&#8220;Childe Roland to the Dark Tower Came,&#8221;</i> even direct and close links could be found to the biographemes of Robert Browning. Moreover, other readings and reviews I cited attest to the fact that it is not only possible, but it is actually done by both contemporary and more modern readers to recur to an extratextual entity especially when one is faced with difficulties during interpretation. In readings of <i>My Last Duchess</i> and of <i>&#8220;Childe Roland&#8221;</i> Authorial intention and the biographical Author were cited for this reason, as happened in the case of <i>Andrea del Sarto,</i> where, if not the Author, then another generated extratextual psychologized entity, the &#8220;nature&#8221; of the Speaker was cited to aid the process of interpretation. 
 
@@ -32,7 +34,9 @@ My readings also appear to support the suggestion that, using the notions of the
 
 In order to further support my suggestion about this general characteristic of the internal form of dramatic monologues, let me consider a text not regarded as a dramatic monologue, William Blake&#8217;s <i>A Poison Tree,</i> a poem included in his <i>Songs of Experience.</i> In this work, the lyrical I is present throughout and is described as active; that is, the role of the Speaker exceeds being an uninvolved narrator. This is, I think, important, as it creates the basic possibility of regarding the &#8216;I&#8217; as a &#8216;person,&#8217; a character similar to the Speakers in Browning&#8217;s dramatic monologues. The theme of the poem, based on its apparently direct statements, could be the notion <i>anger</i> or <i>wrath.</i> Consider, for example, the first stanza: 
 
-> I was angry with my friend:<br>I told my wrath, my wrath did end.<br>I was angry with my foe:<br>I told it not, my wrath did grow. (1&#8211;4) 
+<blockquote>
+I was angry with my friend:
+</blockquote><br>I told my wrath, my wrath did end.<br>I was angry with my foe:<br>I told it not, my wrath did grow. (1&#8211;4) 
 
 Determining the imaged, in my reading, poses no special problems either, as the elements and the visual representation of the poem are centred around a <i>tree,</i> which, finally, &#8220;bore an apple bright&#8221; (10), the poisonous fruit of unexpressed wrath and pretence. In my reading, the perceived distance between <i>anger</i> and <i>tree</i> is large, in other words, representing <i>anger</i> as a <i>tree</i> is unexpected, which fact suggests that in <i>A Poison Tree,</i> metathesis is wide. The same conclusion can be reached by considering the (visual) elements in the poem, which are abundant, but, it must be noted, are also somewhat general; but not as general as elements that were found in <i>Rabbi Ben Ezra.</i> 
 
@@ -52,7 +56,7 @@ Not only the notions introduced turned out to be useful. In my view, and based o
 
 After the submission of my thesis I have realized that it may be more fruitful to distinguish between the extratextual and intratextual Authors based not on the hierarchy suggested by the theory of embedded communicative schemes but on the type and origin of information used in the construction of these entities. This suggestion is based on the observation that, strictly speaking, even the biographical Author is constructed; its supposedly extratextual status rests on the fact that a large amount of extratextual (biographical) information contributes to its generation. Moreover, this definition of the &ldquo;extratextual&rdquo; is in line with the implicit usage of this term in my thesis. The model of embedded communicative schemes still provides, in my view, a useful system aiding the analysis of various addresser entities.<br><br>Please also note that the same theoretical considerations prohibit abandoning the presupposed symmetry of the composition and reception processes in the representational framework (contrary to my suggestion in <a href="#ftn15">footnote 15</a>) as it is, theoretically, guaranteed by this symmetry only that anything can be inferred (and even known) about the process of composition. Different extratextual and intratextual Authors may still be introduced if various reader-responses are to be predicted based on different sets of information (textual only, including literary sources, or including biographemes) using the methods and tools associated with the framework.  
 
-# <a name="Toc148879194"></a>5 Works Cited 
+=<a name="Toc148879194"></a>5 Works Cited =
 
 Whenever possible, I included the year of original appearance in parentheses of texts cited in my review of anti-authorial arguments. 
 

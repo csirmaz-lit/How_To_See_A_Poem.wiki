@@ -4,7 +4,7 @@ The Tomb of the Author in Robert Browning&#8217;s Dramatic Monologues by El&#337
 
 [[Thesis2|Previous section]]
 
-### <a name="Toc148879151"></a>B. The Paradoxes of Robert Langbaum 
+===<a name="Toc148879151"></a>B. The Paradoxes of Robert Langbaum ===
 
 Perhaps one of the most often cited treatise on the genre of dramatic monologue is Robert Langbaum&#8217;s <i>The Poetry of Experience: The Dramatic Monologue in Modern Literary Tradition.</i> From this book originates the notion that a (successful) dramatic monologue achieves its effect via a split between the audience&#8217;s moral judgement on and sympathy for the speaker. In fact, however, this is not the only definition of the dramatic monologue found in Langbaum&#8217;s work. Let me therefore briefly summarize and contrast his definitions, also taking into consideration the suggestion on the internal characteristics of dramatic monologues derived from my representational framework. 
 
@@ -12,9 +12,13 @@ According to Langbaum, the dramatic monologue, like the novel, &#8220;teach[es] 
 
 This is not the only way, however, in which Langbaum tries to grasp the <i>differentia specifica</i> of the dramatic monologue. In contrasting it to the soliloquy, Langbaum makes the observation that in a soliloquy, the meaning is also exposed, which presupposes the existence of a point of view outside the speaker which s/he in some cases may adopt (155). In a dramatic monologue, corresponding to the dialogue in dramatic form rather than to the soliloquy, the speaker &#8220;is absorbed in his own strategy&#8221; (155). It is not possible to leave the established point of view, to change the perspective or for the speaker to change his or her mind (152&#8211;157). Langbaum summarizes the differences in the following way: 
 
-> The soliloquist is concerned with truth, he is trying to find the right point of view; while the speaker of the dramatic monologue starts with an established point of view, and is not concerned with its truth but with trying to impress it on the outside world. (146)
+<blockquote>
+The soliloquist is concerned with truth, he is trying to find the right point of view; while the speaker of the dramatic monologue starts with an established point of view, and is not concerned with its truth but with trying to impress it on the outside world. (146)
+</blockquote>
 
-> The difference is that the soliloquist&#8217;s subject is himself, while the speaker of the dramatic monologue directs his attention outward. [&#8230;] It is not enough for [the soliloquist] to think his thoughts and feel his feelings, he must also describe them as an observer would. (146)
+<blockquote>
+The difference is that the soliloquist&#8217;s subject is himself, while the speaker of the dramatic monologue directs his attention outward. [&#8230;] It is not enough for [the soliloquist] to think his thoughts and feel his feelings, he must also describe them as an observer would. (146)
+</blockquote>
 
 The notion that &#8220;the soliloquist&#8217;s subject is himself&#8221; may easily be related to my idea that in dramatic monologues, the lyrical I is identical with the imaged (while, naturally, subject and imaged are by no means refer to the same thing and are derived from two distinct frameworks). It still does not undermine my proposed &#8216;rule&#8217; for dramatic monologues, partly because the listed differences, and partly because the soliloquy / dramatic monologue distinction is problematized by Langbaum himself. One may find, for example, that Langbaum&#8217;s suggestion that &#8220;it is a favourite device with Browning to have the speaker negate in the end his own argument&#8221; (184) clearly contradicts the prohibition for a speaker in dramatic monologues to leave her point of view. This contradiction can be explained away by suggesting that this negation is merely a recurrence to the <i>real</i> motives of the speaker which are unuttered but have been sensible throughout the monologue. But the notions that the speaker does not &#8220;expound&#8221; a meaning but merely pursues one (189), that the goal of the speaker in <i>&#8220;Childe Roland to the Dark Tower Came&#8221;</i> is self-understanding (198), that there is progress and self-revelation (199) stand in opposition with the idea that objectifying self-spection is characteristic of the soliloquy, while the speaker of the dramatic monologue is concerned with expressing his point of view and impressing it on the outside world. Langbaum even goes as far as suggesting that in <i>&#8220;Childe Roland&#8221;</i> the speaker becomes separate from his environment, just as a soliloquist would when taking an outer point of view: &#8220;the disparity in tense isolates from the dramatic business of the quest the knight&#8217;s pattern-making dialogue with himself&#8221; (198). 
 
@@ -22,11 +26,15 @@ The problematizing of the soliloquy / dramatic monologue opposition, however, do
 
 It is most notable that while Langbaum considers the true Authorial opinion on the Speakers usually unclear, even unknowable (106), he thinks it necessary that the Author <i>be there</i> behind the Speaker in dramatic monologues. Wordsworth&#8217;s <i>The Complaint of a Forsaken Indian Woman</i> and <i>The Affliction of Margaret</i> are not true dramatic monologues according to Langbaum, as 
 
-> Since we are not aware of the poet inside them, there is no means of ingress for us either. There is nothing to apprehend through sympathy, no core of character that is beyond what the speaker says, and therefore no disequilibrium between the speaker&#8217;s utterance and the meaning of the poem. (72)
+<blockquote>
+Since we are not aware of the poet inside them, there is no means of ingress for us either. There is nothing to apprehend through sympathy, no core of character that is beyond what the speaker says, and therefore no disequilibrium between the speaker&#8217;s utterance and the meaning of the poem. (72)
+</blockquote>
 
 On Yeats&#8217;s dramatic monologues, he remarks: 
 
-> It is because we sense in both speakers a consciousness beyond what Jane can intellectually and Ribh can historically lay claim to, because we sense the <i>poet&#8217;s</i> consciousness in them, that we sympathize with their points of view understanding them as experience. It can be said of the dramatic monologue generally that there is at work in it a consciousness, whether intellectual or historical, beyond what the speaker can lay claim to. This consciousness is the mark of the <i>poet&#8217;s projection into the poem;</i> and it is also the pole which attracts our projection, since we find in it the counterpart of our own consciousness. (94, emphasis added)
+<blockquote>
+It is because we sense in both speakers a consciousness beyond what Jane can intellectually and Ribh can historically lay claim to, because we sense the <i>poet&#8217;s</i> consciousness in them, that we sympathize with their points of view understanding them as experience. It can be said of the dramatic monologue generally that there is at work in it a consciousness, whether intellectual or historical, beyond what the speaker can lay claim to. This consciousness is the mark of the <i>poet&#8217;s projection into the poem;</i> and it is also the pole which attracts our projection, since we find in it the counterpart of our own consciousness. (94, emphasis added)
+</blockquote>
 
 In other words, according to these excerpts, Langbaum clearly considers the Author as not dead in dramatic monologues; in fact, s/he must be alive if the dramatic monologue is to be a dramatic monologue at all. 
 
@@ -34,7 +42,9 @@ It is worth noting that Langbaum, throughout the chapter titled &#8220;The Lyric
 
 In Barthes&#8217;s essay, the elevation of the Reader is achieved via the debasement of the Author. In Langbaum, it seems, the reverse process is taking place. That the Reader adopts the speaker&#8217;s point of view and identifies with her (137) is not a surprising suggestion. To amend this statement with the idea that even the Author does so, in other words, that both extratextual agents are represented by the Speaker (52, see also 105) already in the poetry of experience, in Romantic poetry prior to the dramatic monologue, is not unprecedented, either, but is made significant in my argument as it echoes the suggestions made during the investigation of embedded communicative schemes. But Langbaum, it seems, goes even further. When he further describes the dichotomy between soliloquy and dramatic monologue, he raises the idea that dramatic monologues are not addressed to the audience directly (155). After an analysis of T. S. Eliot&#8217;s <i>The Love Song of J. Alfred Prufrock,</i> Langbaum connects an extreme version of this train of thought to the superfluous, lyrical element in dramatic monologues: 
 
-> In introducing the speaker&#8217;s other self as auditor, Eliot makes explicit what is implicit in all the dramatic monologues. All those inadequately motivated and ineffectual utterances are addressed ultimately across the dramatic situation and across the ostensible auditor to some projection of the speaker for whom the superfluous element of the utterance is intended. (190)
+<blockquote>
+In introducing the speaker&#8217;s other self as auditor, Eliot makes explicit what is implicit in all the dramatic monologues. All those inadequately motivated and ineffectual utterances are addressed ultimately across the dramatic situation and across the ostensible auditor to some projection of the speaker for whom the superfluous element of the utterance is intended. (190)
+</blockquote>
 
 This statement is repeated: &#8220;[T]he utterance is in its ultimate effect a private dialogue of the speaker with himself&#8221; (196&#8211;197). With the suggestions of the ostensible auditor and that the Author and the Reader are both identified with the Speaker, these views echo, in some sense, the model of embedded communications which also renders addressees on the topmost levels rudimentary, or, alternatively, suggests that embedded addressers and addressees are identical. One should not forget, however, that Langbaum does furnish the communication with an intratextual addressee: the doppelg&auml;nger of the Speaker. 
 
@@ -42,11 +52,13 @@ The self-addressedness, in any case, contradicts what Langbaum postulated when e
 
 In conclusion, it can be said that all definitions of the dramatic monologue Langbaum puts forward is problematized nearly to the point where they become tautological assertions. We are, therefore, despite the extended critique of Langbaum of the attempted characterisation of the dramatic monologue before his work, still left without a usable definition of the genre. It has been apparent, however, that on the theoretical level, Langbaum considers the author to be prominent in dramatic monologues, a postulate problematized by his own readings of specific poems. 
 
-### <a name="Toc148879152"></a>C. The Reception of the Dramatic Monologue 
+===<a name="Toc148879152"></a>C. The Reception of the Dramatic Monologue ===
 
 It is suggested widely that the interpretative strategy prevalent in Browning&#8217;s time did not accept too easily the assumption that a lyrical utterance is independent of its ultimate addresser, the extratextual Author, in the sense that the &#8216;I&#8217; of the utterance cannot be identified with the poet, and thus, the poet appears to temporarily assume and discard personalities at his or her will (see, for example, Hesse 82&#8211;84). Elizabeth Barrett suggests that Browning&#8217;s masks be thrown away: 
 
-> I do not think that, with all that music in you, only your personality should be dumb, nor that having thought so much &amp; deeply on life &amp; its ends, you should not teach what you have learnt, in the directest &amp; most impressive way, the mask thrown away however moist with the breath. (qtd. in Hesse 83)
+<blockquote>
+I do not think that, with all that music in you, only your personality should be dumb, nor that having thought so much &amp; deeply on life &amp; its ends, you should not teach what you have learnt, in the directest &amp; most impressive way, the mask thrown away however moist with the breath. (qtd. in Hesse 83)
+</blockquote>
 
 Frederick James Furnivall (1825&#8211;1910), in turn, appears to be downright irritated by the concept of the <i>mask.</i> He complains about these mediators &#8220;whose bodies I would fain kick out of the way, in order to get face to face with the poet himself, and hear his own voice speaking his own thoughts, man to man, soul to soul&#8221; (qtd. in Hesse 83). 
 
@@ -54,7 +66,7 @@ However, these opinions appear to be extreme. As reactions collected in <i>Brown
 
 It seems that the dramatic monologue introduced a <i>partly</i> new approach to the relationship to speakers in literary works. Regardless whether readers found it difficult to interpret a poem in the seeming absence of its Author, or did it easily, it is still to be seen to what extent did they read the Author &#8216;into&#8217; the text; whether it was supposed that the Author was &#8216;hiding&#8217; behind the Speaker, was totally missing from the text, or was present in it as the true addresser, or none of the above variants; whether the apparent lack of moral judgment on reprehensible speakers was seen as a fault on the Author&#8217;s part, or managed, as Langbaum thinks it the true goal of dramatic monologues, to regenerate morals and judgements in the Readers (4). 
 
-## <a name="Toc148879153"></a>3.2 The Selection of Poems 
+==<a name="Toc148879153"></a>3.2 The Selection of Poems ==
 
 I have tried to select some of Browning&#8217;s dramatic monologues for close scrutiny in a way that they span most of the types of dramatic monologues found in Browning&#8217;s oeuvre. Characteristics that I took into account were the following ones: 
 
@@ -72,13 +84,13 @@ I treat poems in isolation to be able to focus, as much as possible, on the text
 
 The presence of the extratextual Author as suggested by my reading shall also be compared to the extent of metathesis in the particular poem, as this latter property was argued to signal Authorial presence on a general level. Moreover, I shall also investigate whether my suggestion regarding the Speaker (lyrical I) and the imaged holds for the selected poems or not. Whenever appropriate, the reading shall be amended by an &#8216;extratextual&#8217; one in which I consider the sources of and intertextual allusions in the poems. My conclusions will be contrasted to other readings of the same poems. These readings (reviews or analyses) are considered as pieces of evidence regarding the treatment of the Author by audiences ranging from the Victorian to the (post)modern. 
 
-## <a name="Toc148879154"></a>3.3 <i>My Last Duchess</i> 
+==<a name="Toc148879154"></a>3.3 <i>My Last Duchess</i> ==
 
 This relatively short poem was published first in 1842, in the collection titled <i>Dramatic Lyrics,</i> under the title of <i>Italy and France: I. Italy.</i> Then, <i>My Last Duchess</i> was paired with the poem later to be known as <i>Count Gismond;</i> the poem was given its new title in 1849. The monologue is uttered by an Italian Duke and relates the fate of his late wife, which, in turn, casts an unfavourable light on the Speaker. 
 
-### <a name="Toc148879155"></a>A. Reading 
+===<a name="Toc148879155"></a>A. Reading ===
 
-#### <a name="Toc148879156"></a>A.1 Intratextual Reading 
+====<a name="Toc148879156"></a>A.1 Intratextual Reading ====
 
 It is the new title that I begin my reading with. It is apparent that unlike in the case of many other dramatic monologues (<i>Andrea del Sarto, Caliban upon Setebos, The Bishop Orders His Tomb at Saint Praxed&#8217;s Church</i> to name a few) the title does not define the Speaker or an action of her or him taking course during the poem to follow. Instead, it only names an element that is talked <i>about,</i> like Setebos in the Caliban-monologue. This observation, and the fact that the Duchess indeed appears to be described in detail in the poem, foreshadows the possibility of regarding the Duchess as the imaged, which conclusion would contradict my assumption that in dramatic monologues in general, the Speaker occupies this position. As I shall attempt to show later, despite the title, the latter conclusion can be supported based on the text of the poem. 
 

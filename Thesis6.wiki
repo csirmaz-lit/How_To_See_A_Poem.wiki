@@ -4,7 +4,7 @@ The Tomb of the Author in Robert Browning&#8217;s Dramatic Monologues by El&#337
 
 [[Thesis5|Previous section]]
 
-#### <a name="Toc148879171"></a>A.2 An Extratextual Reading 
+====<a name="Toc148879171"></a>A.2 An Extratextual Reading ====
 
 Andrea&#8217;s portrayal by Browning shall be compared to Giorgio Vasari&#8217;s account in order to see whether authorial presence suggested by my intratextual reading is accompanied by a traceable deviation from Vasari&#8217;s text. 
 
@@ -18,7 +18,7 @@ The last point of difference, however, is clearly signalled by intratextual evid
 
 This instance of authorial presence is further supported by considering Browning&#8217;s own position. In a letter to Elizabeth Barrett postmarked on 11 February 1845, he describes in a lengthy paragraph his relationship with his audience and the critics. &#8220;Not being listened to by one human creature would, I hope, in nowise affect me&#8221; (<i>Letters</i> 18), he writes, and, after likening his poems to cabbages grown in his garden, and considering what positive effects people think favourable reception might have on his life, exclaims: &#8220;[B]ut you see! Indeed I force myself to say ever and anon, in the interest of the market-gardeners regular, and Keatses proper, &#8216;It&#8217;s nothing to <i>you,</i> critics, hucksters, all of you, if I <i>have</i> this garden and this conscience&#8217;&nbsp;&#8221; (<i>Letters</i> 18&#8211;19). &#8220;He is, he insists, and intends to remain, quite independent of his critics, and of the public as well&#8221; (Litzinger and Smalley 1), summarizes this paragraph the &#8220;Introduction&#8221; to <i>Browning: The Critical Heritage.</i> In this respect and at this point in <i>Andrea del Sarto,</i> Browning appears to have projected his own ideal status, despite Vasari&#8217;s account, into the text. 
 
-#### <a name="Toc148879172"></a>A.3 Conclusion 
+====<a name="Toc148879172"></a>A.3 Conclusion ====
 
 In my reading of <i>Andrea del Sarto,</i> the Author is far from being totally absent from the poem. This suggestion appears to hold for various functions of the Author. The presence of a generated methodological Author can be felt in the form of the poem, in the text surrounding it, and in the occasional discrepancies in the poem itself. This presence, in turn, could be related to the process of composition of the poem, to the usage of sources and to elements from the biography of its Author&#8212;in other words, to a presence of the generator extratextual, biographical Author. That is, if to a limited degree only, but the Author could be traced in a genre in which it is supposed to be dead to an exceptional degree, where a clearly indicated mask is placed in front of the Author. This conclusion is also attested to by the slightly narrower metathesis. 
 
@@ -30,15 +30,17 @@ My reading of <i>Andrea del Sarto</i> also suggests that its internal structure,
 
 Let me now turn to other readings of <i>Andrea del Sarto</i> to see to what degree the Author is / was perceived to be dead in it, and whether authorial presence is / was perceived at the points mentioned in my reading. 
 
-### <a name="Toc148879173"></a>B. Reading Reading 
+===<a name="Toc148879173"></a>B. Reading Reading ===
 
-#### <a name="Toc148879174"></a>B.1 Reception in Browning&#8217;s Time 
+====<a name="Toc148879174"></a>B.1 Reception in Browning&#8217;s Time ====
 
 Let me relate four relevant reactions to <i>Andrea del Sarto</i> that could be found in Litzinger and Smalley. The first reactions attest to the fact that a mask indeed could be interpreted and dealt with, as expected, without any difficulty or reservation. The third and the fourth one, conversely, present a way of reading that supposes a closer connection between Speaker and Author thus securing the Author&#8217;s presence in this dramatic monologue. 
 
 David Masson writes the following about the poem: 
 
-> In the piece entitled &#8216;Andrea Del Sarto&#8217;, we have a companion-portrait, equally vivid, of a painter of graver and more melancholy nature. These two poems [<i>Andrea del Sarto</i> and <i>Fra Lippo Lippi</i>] are, in fact, biographies in miniature, and, probably, give a more perfect idea of the two men as they lived, and of the principles on which they painted, than many more extensive accounts of them. (182)
+<blockquote>
+In the piece entitled &#8216;Andrea Del Sarto&#8217;, we have a companion-portrait, equally vivid, of a painter of graver and more melancholy nature. These two poems [<i>Andrea del Sarto</i> and <i>Fra Lippo Lippi</i>] are, in fact, biographies in miniature, and, probably, give a more perfect idea of the two men as they lived, and of the principles on which they painted, than many more extensive accounts of them. (182)
+</blockquote>
 
 In Masson&#8217;s reading, the Speaker, because of the historical faithfulness, is independent of the Author; apparently nothing remains of the Author in the text, the Author is really dead. 
 
@@ -52,7 +54,7 @@ This can well be an instance of authorial presence to which Langbaum refers when
 
 Reactions to <i>Andrea del Sarto</i> contemporary with the poem posited various relationships between its Author and Speaker. The majority of the readings, however, could be interpreted as regarding the Author present in the poem and contributing to its interpretation. While this might be regarded as a consequence of the influence of an interpretative strategy at odds with so direct a notion of a mask in front of an Author, I regard them as pieces of evidence that the Author (at this point, it is unclear whether the intratextual or the extratextual one) is not entirely dead for the Readers, that the Author, even after its necessary transcendental death in discourse, leaves traces, its textual remains, its tomb in the poem. 
 
-#### <a name="Toc148879175"></a>B.2 Reading Readings of Later Days 
+====<a name="Toc148879175"></a>B.2 Reading Readings of Later Days ====
 
 In considering some readings of <i>Andrea del Sarto</i> well after Browning&#8217;s, let me proceed, at start, in an approximately chronological order. 
 
@@ -62,7 +64,7 @@ Richard D. Altick&#8217;s reading (1968) also concentrates on the feelings and a
 
 James Hogg (2000) presents no exception to this line. His reading, interrupting and intermingled with a review of readings of <i>Andrea del Sarto,</i> hardly exceeds a prose paraphrase (70&#8211;71), and, as in the previous readings, its focus is on the actions and probable feelings of the Speaker. Many of the readings he cites also analyse the poem (or, rather, Andrea) in a psychological manner, including William Lyon Phelps, who argues that &#8220;[i]t is <i>natural</i> that he, whose paintings show perfection of form without spirit, should have married a woman of physical beauty devoid of soul&#8221; ([1912], qtd. in Hogg 72, emphasis added); Mark Roberts, according to whom Andrea &#8220;<i>chose</i> Lucrezia and the life that went with her, because <u>that was the kind of man he was</u>&#8221; ([1966], qtd. in Hogg 73, underline added); and Norton B Crowell, who wonders whether Andrea and Lucrezia can decide whose fault the whole situation is ([1972]. qtd. in Hogg 73). However, Hogg cites three authors who appear to discover the extratextual Author in the poem. Thomas Collins regards the poem a statement expressing Browning&#8217;s idea that &#8220;flesh and soul&#8221; are to be integrated in order to achieve meaning ([1967], Hogg 72); Betty Miller, according to Hogg, sees a parallel between Lucrezia and Elizabeth Barrett thus establishing a biographical link ([1952], Hogg 73), and David Shaw argues for an artistic parallel between Andrea and Browning ([1968], Hogg 73&#8211;74). 
 
-### <a name="Toc148879176"></a>C. Conclusion 
+===<a name="Toc148879176"></a>C. Conclusion ===
 
 The Author appears to be more alive in <i>Andrea del Sarto</i> than in the poems previously analysed. What is, I think, even more important, is that here, ties could be established to the pretextual, biographical Author, while such connections could not be discovered by my readings in the cases of <i>My Last Duchess</i> or in that of <i>The Bishop Orders His Tomb.</i> 
 
@@ -70,11 +72,11 @@ Other readings of <i>Andrea del Sarto,</i> as my brief overview suggests, see th
 
  
 
-## <a name="Toc148879177"></a>3.6 <i>&#8220;Childe Roland to the Dark Tower Came&#8221;</i> 
+==<a name="Toc148879177"></a>3.6 <i>&#8220;Childe Roland to the Dark Tower Came&#8221;</i> ==
 
 <i>&#8220;Childe Roland to the Dark Tower Came&#8221;</i> was published in Browning&#8217;s collection titled <i>Men and Women</i> in 1855. According to Abrams et al., the poem, relating an apparently aimless quest set in a nightmare-like landscape, was composed three years earlier (2:1373). One of the most important features of the poem which sets it apart from many other dramatic monologues of Browning is that the past tense is used throughout. At first sight, the past tense might be regarded as a consequence of the intention to integrate a quotation from Shakespeare&#8217;s <i>King Lear</i> into the poem, which is set in simple past. The two occurrences of this line in Browning&#8217;s poem&#8212;one is the title, the other is a part of the very last line&#8212;, however, are direct quotations, therefore, their presence do not require a similar tense in the body of the text. I think, however, that the fact that this line is extracted from an extract in Shakespeare&#8217;s play from a ballad-like song did influence the Author who then was, in a sense, compelled to write the very ballad the line is taken from&#8212;a task that, on the level of form, requires the conventions of story-telling, thus the use of the past tense. In my reading, I also attempt to investigate the effect of this choice. 
 
-### <a name="Toc148879178"></a>A. Reading 
+===<a name="Toc148879178"></a>A. Reading ===
 
 Similarly to its tense, the title and the subtitle of the poem also differ from those of many other dramatic monologues of the same Author. The title is a quotation, to be uttered by the Speaker. The subtitle sets a reference (similarly to the subtitle of <i>My Last Duchess,</i> for example), but reference here is not to a historical person, but to an extract from a literary work. The Speaker is defined in neither; he is not even named, as Arnold Saphiro points out (94). The imperative of the subtitle, however, makes it apparent that it is addressed by an entity above the Speaker, the Inscriber or the Author. Despite the lack of a direct reference to a personage, the subtitle does contain an indirect one: to Edgar in Shakespeare&#8217;s play. Indeed, parallels can be established between the environment around the Speaker, and the past adventures of &#8220;Poor Tom&#8221; as related by Edgar. 
 
@@ -84,11 +86,15 @@ Direct quotations in <i>&#8220;Childe Roland,&#8221;</i> similarly to other dram
 
 As the only more or less directly defined entities of <i>&#8220;Childe Roland&#8221;</i> are the Speaker and the Author, it comes as no surprise that it is often attempted to relate the two, as readings cited in the next section show. Such a connection, in my reading, is suggested by the text at several points, as the Speaker&#8217;s contemplation can be related to Browning&#8217;s literary career. Lines 19&#8211;24 describe the joy of success not even sought for anymore: 
 
-> For, what with my whole word-wide wandering,<br>&nbsp;&nbsp;&nbsp;What with my search drawn out through years, my hope<br>&nbsp;&nbsp;&nbsp;Dwindled into a ghost not fit to cope<br>With that obstreperous joy success would bring,<br>I hardly tried now to rebuke the spring<br>&nbsp;&nbsp;&nbsp;My heart made, finding failure in its scope. (ll. 19&#8211;24) 
+<blockquote>
+For, what with my whole word-wide wandering,
+</blockquote><br>&nbsp;&nbsp;&nbsp;What with my search drawn out through years, my hope<br>&nbsp;&nbsp;&nbsp;Dwindled into a ghost not fit to cope<br>With that obstreperous joy success would bring,<br>I hardly tried now to rebuke the spring<br>&nbsp;&nbsp;&nbsp;My heart made, finding failure in its scope. (ll. 19&#8211;24) 
 
 Starting at line 37, one finds 
 
-> This, I had so long suffered in this quest,<br>&nbsp;&nbsp;&nbsp;Heard failure prophesied so oft, been writ<br>&nbsp;&nbsp;&nbsp;So many times among &#8220;The Band&#8221;&#8212;to wit,<br>The knights who to the Dark Tower&#8217;s search addressed<br>Their steps&#8212;that just to fail as they, seemed best,<br>&nbsp;&nbsp;&nbsp;And all the doubt was now&#8212;should I be fit? (ll. 37&#8211;42) 
+<blockquote>
+This, I had so long suffered in this quest,
+</blockquote><br>&nbsp;&nbsp;&nbsp;Heard failure prophesied so oft, been writ<br>&nbsp;&nbsp;&nbsp;So many times among &#8220;The Band&#8221;&#8212;to wit,<br>The knights who to the Dark Tower&#8217;s search addressed<br>Their steps&#8212;that just to fail as they, seemed best,<br>&nbsp;&nbsp;&nbsp;And all the doubt was now&#8212;should I be fit? (ll. 37&#8211;42) 
 
 Intratextually, these portions are signalled by the lack of visual elements and the abundance of nouns general in meaning. The text generates meaning on the level of notions; layer II here is nonexistent, layer III can be directly generated from layer I, and, in my reading, it is supposed by readers that during the process of composition, layer III was directly rendered into layer I. In other words, what one hears here is taken more to be the voice of the Author, especially as elsewhere, as I shall show, the Speaker uses language rendered via images, via layer II. 
 

@@ -1,4 +1,4 @@
-# The Tomb of the Author in Robert Browning&#8217;s Dramatic Monologues
+=The Tomb of the Author in Robert Browning&#8217;s Dramatic Monologues=
 
 El&#337;d P&aacute;l Csirmaz<br>MA Thesis (for MA in English Language and Literature)<br>E&ouml;tv&ouml;s Lor&aacute;nd University (ELTE), Budapest, Hungary, 2006<br>Supervisor: P&eacute;ter D&aacute;vidh&aacute;zi, Habil. Docent, DSc.
 
@@ -8,7 +8,7 @@ Even after the death of the Author, its remains, its tomb appears to mark a text
 
 My readings are done with the help of notions and suggestions derived from two frameworks I introduce in the course of the argument. They not only help in tracing and investigating the Author and related entities, like the Inscriber or the Speaker, but they also provide an alternative description of the genre of the dramatic monologue. 
 
-=<a name="contents"></a>Contents =
+=Full Contents=
 
 * [[Thesis0#Toc148879136|1 Introduction]]
 * [[Thesis0#Toc148879137|2 The Theory of the Author]]
